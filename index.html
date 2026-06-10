@@ -1,1191 +1,755 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2BYDB9E2QE"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-2BYDB9E2QE');
-  </script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Tunisian Automation Group : automatisations pour les PME tunisiennes. Traitement de documents, recherche intelligente, pipelines de données, outils IA sur mesure. Construits, intégrés et maintenus en Tunisie.">
-  <meta name="theme-color" content="#FFFFFF">
-  <meta property="og:title" content="Tunisian Automation Group">
-  <meta property="og:description" content="TAG construit et maintient des automatisations concrètes pour les PME tunisiennes — documents, données, recherche interne, outils IA sur mesure.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://tunisian-automation.com/">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="canonical" href="https://tunisian-automation.com/">
-  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-  <meta name="robots" content="index, follow">
-  <meta name="author" content="Tunisian Automation Group">
-  <title>Tunisian Automation Group : Automatisation et IA pour les PME Tunisiennes</title>
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/android-chrome-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="assets/android-chrome-512x512.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": ["Organization", "ProfessionalService"],
-    "name": "Tunisian Automation Group",
-    "alternateName": "TAG",
-    "url": "https://tunisian-automation.com",
-    "description": "Automatisation pour les PME tunisiennes : traitement de documents, recherche intelligente, pipelines de données et outils IA sur mesure. Construits, intégrés et maintenus en Tunisie.",
-    "foundingDate": "2026",
-    "founder": { "@type": "Person", "name": "Yassine Dkhaili" },
-    "address": { "@type": "PostalAddress", "addressCountry": "TN", "addressLocality": "Tunis" },
-    "areaServed": { "@type": "Country", "name": "Tunisia" },
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://tunisian-automation.com/assets/android-chrome-512x512.png",
-      "width": 512,
-      "height": 512
-    },
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "email": "yassine.dkhaili@tunisian-automation.com",
-      "contactType": "sales",
-      "availableLanguage": ["Arabic", "French", "English"]
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tunisian Automation Group: Automate the work. With AI.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Fragment+Mono&family=Noto+Kufi+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#03050B; --bg2:#060A14; --bg3:#0A101F;
+    --panel:rgba(255,255,255,.035); --panel-2:rgba(255,255,255,.06);
+    --line:rgba(255,255,255,.09); --line-soft:rgba(255,255,255,.05);
+    --txt:#F2F5FA; --txt2:#A9B3C9; --muted:#5F6B85;
+    --blue:#2E6BFF; --cyan:#54E0FF; --hot:#FF5470; --ok:#3DDC97;
+    --grad:linear-gradient(92deg,#2E6BFF 0%,#54E0FF 100%);
+    --fd:'Clash Display',sans-serif; --fb:'Satoshi',sans-serif; --fm:'Fragment Mono',monospace; --fs:'Instrument Serif',serif;
+    --ease:cubic-bezier(.16,1,.3,1); --max:1280px;
   }
-  </script>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{overflow-x:clip;background:var(--bg);scroll-behavior:smooth}
+  body{font-family:var(--fb);background:var(--bg);color:var(--txt);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip;width:100%;max-width:100%}
+  body::after{content:"";position:fixed;inset:0;z-index:96;pointer-events:none;opacity:.05;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  ::selection{background:var(--blue);color:#fff}
+  ::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg)}
+  ::-webkit-scrollbar-thumb{background:#1B2438;border-radius:99px}::-webkit-scrollbar-thumb:hover{background:#27334E}
+  .wrap{max-width:var(--max);margin-inline:auto;padding-inline:38px;position:relative;z-index:2}
+
+  .prog{position:fixed;top:0;left:0;height:2px;width:100%;z-index:90;transform-origin:0 50%;transform:scaleX(0);background:var(--grad)}
+  .cur,.cur2{position:fixed;top:0;left:0;z-index:999;pointer-events:none;border-radius:50%;display:none}
+  .cur{width:8px;height:8px;background:var(--cyan);transform:translate(-50%,-50%)}
+  .cur2{width:38px;height:38px;border:1.5px solid rgba(84,224,255,.45);transform:translate(-50%,-50%);transition:width .25s var(--ease),height .25s var(--ease),border-color .25s}
+  .cur2.big{width:64px;height:64px;border-color:rgba(84,224,255,.9)}
+  @media(pointer:fine){.cur,.cur2{display:block}}
+
+  .kick{display:inline-flex;align-items:center;gap:12px;font-family:var(--fm);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);margin-bottom:24px}
+  .h2{font-family:var(--fd);font-weight:600;font-size:clamp(2.3rem,5.2vw,4.4rem);line-height:1.02;letter-spacing:-.02em}
+  .mark{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+  .lead{font-size:1.14rem;color:var(--txt2);max-width:60ch;margin-top:20px;line-height:1.66}
+  .sec-head{margin-bottom:54px;max-width:860px;position:relative;z-index:2}
+  .section{padding:118px 0;position:relative}
+  .section+.section{border-top:1px solid var(--line-soft)}
+  .section--alt{background:var(--bg2)}
+
+  .btn{font-family:var(--fb);font-weight:700;font-size:.98rem;padding:16px 30px;border-radius:999px;cursor:pointer;border:none;transition:.3s var(--ease);display:inline-flex;align-items:center;gap:10px;white-space:nowrap;position:relative;overflow:hidden}
+  .btn--p,.btn--acc{background:var(--grad);color:#04122E;box-shadow:0 14px 44px -12px rgba(46,107,255,.75)}
+  .btn--p::after,.btn--acc::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.5) 50%,transparent 62%);transform:translateX(-110%);transition:transform .7s var(--ease)}
+  .btn--p:hover::after,.btn--acc:hover::after{transform:translateX(110%)}
+  .btn--p:hover,.btn--acc:hover{box-shadow:0 18px 58px -12px rgba(84,224,255,.7)}
+  .btn--g{background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--txt);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+  .btn--g:hover{border-color:rgba(84,224,255,.55);color:var(--cyan)}
+  .btn .ar{transition:.25s var(--ease)}.btn:hover .ar{transform:translateX(4px)}
+
+  /* NAV */
+  .nav{position:fixed;inset:16px 0 auto;z-index:80;transition:.3s ease}
+  .nav__in{display:flex;align-items:center;justify-content:space-between;height:62px;padding-inline:24px;border-radius:999px;border:1px solid transparent;transition:.35s var(--ease)}
+  .nav.scrolled .nav__in{background:rgba(6,10,20,.66);border-color:var(--line);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);box-shadow:0 20px 50px -20px rgba(0,0,0,.7)}
+  .brand{display:flex;align-items:center;gap:11px;font-family:var(--fd);font-weight:700;font-size:1.25rem}
+  .brand .mk{width:32px;height:32px;border-radius:9px;background:var(--grad);color:#04122E;display:flex;align-items:center;justify-content:center;font-size:.9rem;box-shadow:0 8px 22px -8px rgba(46,107,255,.8)}
+  .brand small{font-family:var(--fm);font-weight:400;font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .links{display:flex;align-items:center;gap:28px}
+  .links a:not(.cta){font-family:var(--fm);font-size:.72rem;letter-spacing:.06em;color:var(--txt2);transition:.2s;position:relative}
+  .links a:not(.cta)::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--grad);transition:.3s var(--ease)}
+  .links a:not(.cta):hover{color:var(--txt)}.links a:not(.cta):hover::after{width:100%}
+  .cta{background:var(--grad);color:#04122E!important;font-weight:700;font-size:.85rem;padding:11px 21px!important;border-radius:999px;transition:.25s var(--ease);box-shadow:0 10px 26px -10px rgba(46,107,255,.8)}
+  .cta:hover{transform:translateY(-1px);box-shadow:0 14px 34px -10px rgba(84,224,255,.7)}
+  .lang{display:inline-flex;align-items:center;gap:4px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:7px 12px;cursor:pointer;font-family:var(--fm);font-size:.7rem;letter-spacing:.04em;color:var(--txt2);transition:.2s var(--ease)}
+  .lang:hover{border-color:rgba(84,224,255,.55);color:var(--cyan)}
+  .lang__sep{opacity:.4}
+  html[lang="en"] .lang__en,html[lang="fr"] .lang__fr{color:var(--cyan);font-weight:700}
+  .burger{display:none;flex-direction:column;gap:5px;width:38px;height:38px;padding:9px;background:none;border:none;cursor:pointer;z-index:95}
+  .burger span{height:2px;background:var(--txt);border-radius:2px;transition:.3s var(--ease)}
+
+  /* HERO */
+  .hero{position:relative;overflow:hidden;padding:150px 0 96px}
+  .hero::after{content:"";position:absolute;top:-180px;right:-120px;width:820px;height:820px;border-radius:50%;background:radial-gradient(closest-side,rgba(46,107,255,.18),transparent 70%);pointer-events:none;z-index:0}
+  .hero__grid{display:grid;grid-template-columns:1.02fr .98fr;gap:54px;align-items:center;position:relative;z-index:3}
+  .hero .panel{max-width:none;margin:0;perspective:1200px}
+  .tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--fm);font-size:.7rem;letter-spacing:.08em;color:var(--txt2);background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:999px;padding:9px 17px;margin-bottom:30px}
+  .tag i{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 12px var(--ok);animation:pulse 1.8s infinite}
+  h1{font-family:var(--fd);font-weight:600;font-size:clamp(2.8rem,6vw,5.4rem);line-height:.98;letter-spacing:-.028em;margin-bottom:26px}
+  h1 .l{display:block;animation:r .9s var(--ease) both}
+  h1 .l:nth-child(2){animation-delay:.12s}
+  .sub{font-size:1.18rem;line-height:1.62;color:var(--txt2);max-width:46ch;margin-bottom:34px;animation:r 1s var(--ease) .3s both}
+  .sub b{color:var(--txt);font-weight:700}
+  .ctas{display:flex;gap:14px;flex-wrap:wrap;align-items:center;animation:r 1s var(--ease) .42s both}
+  .stats{display:flex;margin-top:44px;flex-wrap:wrap;animation:f 1.1s var(--ease) .56s both}
+  .stats div{padding-right:30px;margin-right:30px;border-right:1px solid var(--line)}
+  .stats div:last-child{border:none}
+  .stats .n{font-family:var(--fd);font-weight:600;font-size:1.6rem}
+  .stats .x{font-family:var(--fm);font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+
+  /* DEMO CARDS */
+  .panel{position:relative;z-index:2}
+  .card{background:var(--bg3);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 0 0 1px rgba(84,224,255,.04),0 50px 110px -40px rgba(0,0,0,.85),0 30px 80px -30px rgba(46,107,255,.28)}
+  .cbar{display:flex;align-items:center;gap:9px;padding:15px 20px;border-bottom:1px solid var(--line-soft);background:rgba(255,255,255,.02)}
+  .cbar .t{font-family:var(--fm);font-size:.7rem;color:var(--muted)}
+  .cbar .live{margin-left:auto;font-family:var(--fm);font-size:.64rem;color:var(--ok);display:inline-flex;align-items:center;gap:6px}
+  .cbar .live i{width:6px;height:6px;border-radius:50%;background:var(--ok);animation:pulse 1.6s infinite}
+  .cbody{display:grid;grid-template-columns:.74fr 1fr}
+  .c{padding:20px}
+  .c--doc{border-right:1px solid var(--line-soft);background:rgba(255,255,255,.015)}
+  .cl{font-family:var(--fm);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+  .doc{position:relative;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;aspect-ratio:1240/1860;box-shadow:0 14px 34px -14px rgba(0,0,0,.8)}
+  .doc img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+  .scan{position:absolute;left:0;right:0;top:0;height:54px;opacity:0;background:linear-gradient(to bottom,transparent,rgba(84,224,255,.16) 60%,rgba(84,224,255,.5));box-shadow:0 2px 18px 1px rgba(84,224,255,.5)}
+  .scan::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--cyan)}
+  .on .scan{opacity:1;animation:scan 2.3s var(--ease) infinite}
+  .hl{position:absolute;border:1.5px solid var(--blue);background:rgba(46,107,255,.08);border-radius:4px;opacity:0;transform:scale(.97);transition:.35s var(--ease)}
+  .hl.show{opacity:1;transform:none}
+  .hl--1{left:3%;top:1.8%;width:61%;height:13.5%}.hl--2{left:4%;top:77.5%;width:90%;height:16.5%;border-color:var(--ok);background:rgba(61,220,151,.08)}
+  .rh{display:flex;align-items:center;gap:10px;margin-bottom:4px}
+  .rh .d{width:30px;height:30px;border-radius:9px;background:var(--grad);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px -8px rgba(46,107,255,.8);flex-shrink:0}.rh .d svg{width:16px;height:16px;color:#04122E}
+  .rh .h{font-family:var(--fd);font-weight:600;font-size:1.08rem}
+  .rh .cf{margin-left:auto;font-family:var(--fm);font-size:.64rem;color:var(--cyan);opacity:0;transition:.4s}.done .rh .cf{opacity:1}
+  .stt{font-family:var(--fm);font-size:.68rem;color:var(--muted);margin:4px 0 16px 40px;min-height:1em}.stt .c{color:var(--cyan)}
+  .rows{display:flex;flex-direction:column;gap:8px;margin-bottom:15px}
+  .r{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 15px;border:1px solid var(--line-soft);border-radius:10px;background:rgba(255,255,255,.03);opacity:0;transform:translateY(6px);transition:.4s var(--ease)}
+  .r.show{opacity:1;transform:none}
+  .r .k{font-family:var(--fm);font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .r .v{font-weight:700;font-size:.93rem;display:flex;align-items:center;gap:8px}.r .v .ok{color:var(--ok);display:inline-flex}.r .v .ok svg{width:14px;height:14px}
+  .sync{display:flex;align-items:center;gap:12px;padding:13px 16px;border-radius:12px;background:rgba(61,220,151,.08);border:1px solid rgba(61,220,151,.3);opacity:0;transform:translateY(7px);transition:.5s var(--ease)}.done .sync{opacity:1;transform:none}
+  .sync .sc{width:28px;height:28px;border-radius:50%;background:var(--ok);color:#04122E;display:flex;align-items:center;justify-content:center;flex-shrink:0}.sync .sc svg{width:15px;height:15px}
+  .sync .st strong{display:block;font-size:.89rem}.sync .st span{font-size:.74rem;color:var(--txt2)}
+  .sync .sd{margin-left:auto;display:flex;gap:5px}.sync .sd span{font-family:var(--fm);font-size:.62rem;color:var(--txt2);border:1px solid var(--line);border-radius:6px;padding:3px 8px}
+  /* security log */
+  .seclog{padding:20px}
+  .rq{font-family:var(--fm);font-size:.74rem;color:var(--txt2)}
+  .stat-ok{font-family:var(--fm);font-size:.62rem;font-weight:700;color:var(--ok);background:rgba(61,220,151,.12);padding:3px 9px;border-radius:6px;letter-spacing:.03em}
+  .stat-bad{font-family:var(--fm);font-size:.62rem;font-weight:700;color:var(--hot);background:rgba(255,84,112,.14);padding:3px 9px;border-radius:6px;letter-spacing:.03em}
+  .r--bad{border-color:rgba(255,84,112,.4)!important;background:rgba(255,84,112,.06)!important}
+  .secalert{background:rgba(255,84,112,.1);border-color:rgba(255,84,112,.32)}
+  .secalert .sc{background:var(--hot);color:#fff}
+
+  /* invoice (white document) */
+  .inv{position:absolute;inset:0;padding:8% 6%;display:flex;flex-direction:column;background:#fff;font-family:var(--fb);color:#0A0B0C}
+  .inv__top{display:flex;justify-content:space-between;align-items:flex-start;padding-bottom:5%;border-bottom:1px solid rgba(10,11,12,.12)}
+  .inv__from{display:flex;gap:6px;align-items:center}
+  .inv__logo{width:28px;height:28px;flex-shrink:0;border-radius:6px;background:#0A0B0C;color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-weight:800;font-size:.95rem}
+  .inv__from b{display:block;font-size:.74rem;font-weight:700;line-height:1.25}
+  .inv__from span{font-size:.56rem;color:#83878B}
+  .inv__meta{text-align:right;display:flex;flex-direction:column;line-height:1.35}
+  .inv__meta b{font-family:var(--fd);font-weight:800;font-size:.86rem;letter-spacing:.03em}
+  .inv__meta span{font-size:.58rem;color:#83878B}
+  .inv__bill{margin:6% 0 5%;font-size:.58rem;color:#83878B}
+  .inv__bill b{display:block;font-size:.7rem;color:#0A0B0C;font-weight:600;margin-top:2px}
+  .inv__tbl{width:100%;border-collapse:collapse;font-size:.62rem}
+  .inv__tbl th{text-align:left;font-size:.5rem;text-transform:uppercase;letter-spacing:.05em;color:#83878B;font-weight:600;padding:0 0 7px;border-bottom:1px solid rgba(10,11,12,.06)}
+  .inv__tbl th:nth-child(n+2),.inv__tbl td:nth-child(n+2){text-align:right}
+  .inv__tbl td{padding:8px 0;border-bottom:1px solid rgba(10,11,12,.06);font-weight:500}
+  .inv__tot{margin-top:auto;padding-top:7%;display:flex;flex-direction:column;gap:6px}
+  .inv__tot>div{display:flex;justify-content:space-between;font-size:.64rem;color:#3A3D40}
+  .inv__tot b{font-weight:600}
+  .inv__ttc{padding-top:9px;margin-top:3px;border-top:1.5px solid #0A0B0C}
+  .inv__ttc span{font-family:var(--fd);font-weight:700;color:#0A0B0C}
+  .inv__ttc b{font-family:var(--fd);font-weight:800;font-size:.84rem;color:var(--blue)}
+
+  /* CAPABILITIES */
+  .caps{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;position:relative;z-index:2}
+  .cap{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:34px;overflow:hidden;transition:border-color .3s,box-shadow .4s,transform .4s var(--ease)}
+  .cap::before{content:"";position:absolute;inset:0;opacity:0;transition:.4s;pointer-events:none;background:radial-gradient(420px circle at 50% 0,rgba(84,224,255,.1),transparent 65%)}
+  .cap:hover{border-color:rgba(84,224,255,.4);box-shadow:0 40px 80px -40px rgba(46,107,255,.5);transform:translateY(-6px)}
+  .cap:hover::before{opacity:1}
+  .cap__top{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+  .cap__ic{width:54px;height:54px;border-radius:16px;background:rgba(46,107,255,.12);border:1px solid rgba(46,107,255,.3);color:var(--cyan);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:.35s var(--ease)}
+  .cap:hover .cap__ic{background:var(--grad);color:#04122E;box-shadow:0 12px 30px -8px rgba(46,107,255,.8)}
+  .cap__ic svg{width:24px;height:24px}
+  .cap__n{font-family:var(--fm);font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan)}
+  .cap h3{font-family:var(--fd);font-weight:600;font-size:1.5rem;letter-spacing:-.01em;margin-bottom:12px;line-height:1.14}
+  .cap p{color:var(--txt2);font-size:1rem;line-height:1.64;margin-bottom:18px}
+  .cap__f{display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--line-soft);padding-top:20px}
+  .cap__f li{font-family:var(--fm);font-size:.76rem;color:var(--txt2);padding-left:24px;position:relative}
+  .cap__f li::before{content:"✓";position:absolute;left:0;top:0;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
+  .caps-cta{text-align:center;margin-top:46px}
+
+  /* COMPARISON */
+  .cmp-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;position:relative;z-index:2}
+  .cmp{min-width:640px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--bg3);box-shadow:0 40px 90px -50px rgba(0,0,0,.9)}
+  .crow{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.15fr}
+  .crow+.crow{border-top:1px solid var(--line-soft)}
+  .cc{padding:17px 19px;display:flex;align-items:center;gap:8px;font-size:.94rem;color:var(--txt2);border-left:1px solid var(--line-soft)}
+  .cc:first-child{border-left:none;font-weight:700;color:var(--txt)}
+  .cc--tag{background:rgba(46,107,255,.09)}
+  .crow--head .cc{background:rgba(255,255,255,.025);color:var(--muted);font-family:var(--fm);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;padding:15px 19px}
+  .crow--head .cc--tag{background:var(--grad);color:#04122E}
+  .crow--head .cc--tag b{font-family:var(--fd);font-weight:700;font-size:.97rem;letter-spacing:.02em;text-transform:none}
+  .yes{color:var(--ok);font-weight:700}.no{color:var(--hot);font-weight:700}.mid{color:var(--muted)}
+  .cfoot{padding:19px;text-align:center;font-size:.94rem;color:var(--txt2);background:rgba(255,255,255,.02);border-top:1px solid var(--line-soft)}
+  .cfoot b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+  /* FOUNDER / ABOUT */
+  .founder{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;position:relative;z-index:2}
+  .fcard{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:38px;position:relative;overflow:hidden}
+  .fcard::before{content:"";position:absolute;top:-60px;right:-60px;width:230px;height:230px;border-radius:50%;background:radial-gradient(closest-side,rgba(46,107,255,.22),transparent)}
+  .fcard__top{display:flex;align-items:center;gap:18px;margin-bottom:24px;position:relative}
+  .fav{width:64px;height:64px;border-radius:18px;background:var(--grad);color:#04122E;display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-weight:700;font-size:1.4rem;flex-shrink:0;box-shadow:0 14px 34px -12px rgba(46,107,255,.8)}
+  .fcard__top h4{font-family:var(--fd);font-weight:600;font-size:1.3rem}
+  .fcard__top .role{font-family:var(--fm);font-size:.68rem;color:var(--muted)}
+  .fq{font-family:var(--fs);font-style:italic;font-size:1.5rem;line-height:1.42;color:var(--txt)}
+  .proofs{display:flex;flex-direction:column;gap:14px;margin-top:8px}
+  .proof{display:flex;gap:16px;background:var(--panel);border:1px solid var(--line-soft);border-radius:18px;padding:19px 22px;transition:.3s var(--ease)}
+  .proof:hover{border-color:rgba(84,224,255,.35);transform:translateX(8px)}
+  .proof .pi{width:42px;height:42px;border-radius:12px;background:rgba(46,107,255,.12);border:1px solid rgba(46,107,255,.3);color:var(--cyan);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .proof .pi svg{width:19px;height:19px}
+  .proof strong{display:block;font-weight:700;font-size:1.03rem;margin-bottom:3px}
+  .proof p{font-size:.92rem;color:var(--txt2)}
+
+  /* PROCESS */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative;z-index:2}
+  .step{position:relative;padding:30px;border:1px solid var(--line);border-radius:22px;background:var(--bg2);transition:.35s var(--ease)}
+  .step:hover{transform:translateY(-7px);border-color:rgba(84,224,255,.4);box-shadow:0 32px 64px -34px rgba(46,107,255,.5)}
+  .step__n{font-family:var(--fs);font-style:italic;font-size:2.8rem;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:8px}
+  .step__ic{width:46px;height:46px;border-radius:13px;background:rgba(46,107,255,.12);border:1px solid rgba(46,107,255,.3);color:var(--cyan);display:flex;align-items:center;justify-content:center;margin:6px 0 16px}
+  .step__ic svg{width:22px;height:22px}
+  .step h3{font-family:var(--fd);font-weight:600;font-size:1.22rem;margin-bottom:10px}
+  .step p{color:var(--txt2);font-size:.93rem;line-height:1.6}
+
+  /* FAQ */
+  .faq{max-width:840px;display:flex;flex-direction:column;gap:12px;position:relative;z-index:2}
+  .qa{background:var(--panel);border:1px solid var(--line);border-radius:17px;overflow:hidden;transition:.3s}
+  .qa[open]{border-color:rgba(84,224,255,.4);box-shadow:0 16px 40px -22px rgba(46,107,255,.5);background:var(--panel-2)}
+  .qa summary{list-style:none;cursor:pointer;padding:21px 27px;font-family:var(--fd);font-weight:500;font-size:1.12rem;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  .qa summary::-webkit-details-marker{display:none}
+  .qa summary::after{content:"+";font-family:var(--fm);font-size:1.4rem;color:var(--cyan);transition:.3s;flex-shrink:0}
+  .qa[open] summary::after{transform:rotate(45deg)}
+  .qa__a{padding:0 27px 23px;color:var(--txt2);font-size:.98rem;line-height:1.68}
+
+  /* BOOKING */
+  .book{position:relative;overflow:hidden;padding:130px 0}
+  .book::before{content:"";position:absolute;top:-28%;left:50%;transform:translateX(-50%);width:1200px;height:860px;border-radius:50%;pointer-events:none;background:radial-gradient(closest-side,rgba(46,107,255,.22),transparent 70%)}
+  .book .sec-head{text-align:center;margin-inline:auto;max-width:900px}
+  .book .h2{font-size:clamp(2.5rem,6vw,5rem)}
+  .book .lead{margin-inline:auto}
+  .bgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch;margin-top:50px;position:relative;z-index:2;max-width:1040px;margin-inline:auto}
+  .bprofile{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:36px;display:flex;flex-direction:column;gap:22px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .bprofile h4{font-family:var(--fd);font-weight:600;font-size:1.3rem}
+  .bprofile .role{font-family:var(--fm);font-size:.68rem;color:var(--muted)}
+  .bq{font-family:var(--fs);font-style:italic;font-size:1.34rem;line-height:1.45;color:var(--txt)}
+  .blive{font-family:var(--fm);font-size:.68rem;color:var(--ok);display:inline-flex;align-items:center;gap:8px;background:rgba(61,220,151,.1);border:1px solid rgba(61,220,151,.32);padding:7px 14px;border-radius:999px;width:fit-content;margin-top:auto}
+  .blive i{width:6px;height:6px;border-radius:50%;background:var(--ok);animation:pulse 1.6s infinite}
+  .baction{display:flex;flex-direction:column;gap:18px;justify-content:center;background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:36px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .bd{display:flex;gap:15px}
+  .bd .bn{font-family:var(--fd);font-weight:700;font-size:.84rem;width:32px;height:32px;border-radius:10px;background:rgba(46,107,255,.16);color:var(--cyan);border:1px solid rgba(46,107,255,.4);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .bd strong{display:block;font-weight:700;font-size:1rem;margin-bottom:2px}
+  .bd p{font-size:.88rem;color:var(--txt2)}
+  .bmeta{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+  .bmeta span{font-family:var(--fm);font-size:.66rem;color:var(--txt2);border:1px solid var(--line);border-radius:999px;padding:6px 12px;display:inline-flex;align-items:center;gap:7px}
+  .bmeta i{width:5px;height:5px;border-radius:50%;background:var(--cyan)}
+  .bbtn{margin-top:8px;background:var(--grad);color:#04122E;border:none;cursor:pointer;font-family:var(--fb);font-weight:700;font-size:1.05rem;padding:18px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;gap:10px;transition:.3s var(--ease);box-shadow:0 20px 50px -16px rgba(46,107,255,.8);position:relative;overflow:hidden}
+  .bbtn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.55) 50%,transparent 62%);transform:translateX(-110%);animation:shine 3.4s var(--ease) infinite}
+  .bbtn:hover{transform:translateY(-2px);box-shadow:0 26px 64px -16px rgba(84,224,255,.75)}
+  .bfall{font-size:.86rem;color:var(--muted);text-align:center}.bfall a{color:var(--cyan);border-bottom:1px solid rgba(84,224,255,.3);overflow-wrap:anywhere}
+
+  /* FOOTER */
+  .foot{border-top:1px solid var(--line-soft);padding:46px 0;background:var(--bg2);position:relative;z-index:2}
+  .foot__in{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px}
+  .foot__nav{display:flex;gap:24px;flex-wrap:wrap}
+  .foot__nav a{font-family:var(--fm);font-size:.7rem;color:var(--muted);transition:.2s}.foot__nav a:hover{color:var(--cyan)}
+  .foot small{font-family:var(--fm);font-size:.66rem;color:#3D4660}
+
+  .rv{opacity:0;transform:translateY(34px);filter:blur(6px);transition:opacity .85s var(--ease),transform .85s var(--ease),filter .85s var(--ease)}
+  .rv.in{opacity:1;transform:none;filter:none}
+
+  @keyframes f{from{opacity:0}to{opacity:1}}
+  @keyframes r{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+  @keyframes shine{0%,55%{transform:translateX(-110%)}85%,100%{transform:translateX(110%)}}
+  @keyframes scan{0%{top:5%}55%{top:80%}100%{top:5%}}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(61,220,151,.5)}70%{box-shadow:0 0 0 7px rgba(61,220,151,0)}100%{box-shadow:0 0 0 0 rgba(61,220,151,0)}}
+
+  @media(max-width:920px){
+    .hero{padding:130px 0 70px}
+    .hero__grid{grid-template-columns:1fr;gap:42px}.sub{max-width:none}
+    .caps{grid-template-columns:1fr}
+    .founder{grid-template-columns:1fr;gap:36px}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .bgrid{grid-template-columns:1fr}
+  }
+  @media(max-width:640px){
+    #pourquoi{display:none}
+    .burger{display:flex}
+    .nav{inset:10px 0 auto}
+    .links{position:fixed;inset:0;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(3,5,11,.95);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);opacity:0;pointer-events:none;transition:.3s var(--ease)}
+    .links.open{opacity:1;pointer-events:auto}
+    .links a:not(.cta){font-family:var(--fd);font-size:1.4rem;letter-spacing:0;padding:8px;color:var(--txt)}
+    .links a[href="#pourquoi"]{display:none}
+    .links .lang{font-size:1rem;padding:10px 16px}
+    .links .cta{margin-top:8px;font-size:1rem;padding:14px 28px!important}
+    .section{padding:84px 0}.book{padding:90px 0}
+    .wrap{padding-inline:22px}
+    .steps{grid-template-columns:1fr}
+    .cbody{grid-template-columns:1fr}.c--doc{border-right:none;border-bottom:1px solid var(--line-soft)}
+    .doc{max-width:300px;margin-inline:auto}
+    .stats{flex-wrap:wrap;gap:16px 0}
+    .caps-cta .btn{width:100%;justify-content:center}
+    .cmp-scroll{overflow:visible}.cmp{min-width:0;background:transparent;border:none;box-shadow:none}
+    .crow{display:block;background:var(--bg3);border:1px solid var(--line);border-radius:16px;margin-bottom:12px;overflow:hidden}
+    .crow.crow--head{display:none}
+    .cc{border-left:none;border-top:1px solid var(--line-soft);justify-content:space-between;padding:13px 17px}
+    .cc:first-child{border-top:none;font-family:var(--fd);font-size:1.06rem;background:rgba(255,255,255,.03)}
+    .cc:not(:first-child)::before{content:attr(data-c);font-family:var(--fm);font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+    .cc--tag{background:rgba(46,107,255,.1)}.cc--tag::before{color:var(--cyan)}
+    .cfoot{border:1px solid var(--line);border-radius:16px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .rv,.r,.hl,.sync,.rh .cf{opacity:1!important;transform:none!important;filter:none!important}
+    .scan{display:none}.cur,.cur2{display:none!important}
+  }
+</style>
 </head>
 <body>
+<div class="prog" id="prog"></div>
+<div class="cur" id="cur"></div><div class="cur2" id="cur2"></div>
 
-  <!-- ═══ NAVIGATION ═══ -->
-  <nav class="nav" aria-label="Main navigation">
-    <div class="container nav__inner">
-      <a href="#" class="nav__logo" aria-label="Tunisian Automation Group home">
-        <span class="nav__logo-tag">TAG</span>
-        <span class="nav__logo-full">Tunisian Automation Group</span>
-      </a>
-      <ul class="nav__links" role="list">
-        <li><a href="#services" class="nav__link" data-i18n="nav-services">Nos services</a></li>
-        <li><a href="#why-tag" class="nav__link" data-i18n="nav-why-tag">Pourquoi TAG ?</a></li>
-        <li><a href="#demos" class="nav__link" data-i18n="nav-demos">Cas d'usage</a></li>
-        <li><a href="#about" class="nav__link" data-i18n="nav-about">À propos</a></li>
-        <li><a href="#process" class="nav__link" data-i18n="nav-process">Comment ça marche</a></li>
-        <li><a href="#faq" class="nav__link" data-i18n="nav-faq">FAQ</a></li>
-        <li><a href="#contact" class="nav__link nav__link--cta" data-i18n="nav-cta">Réserver une consultation</a></li>
-      </ul>
-      <div class="nav__end">
-        <button class="lang-toggle" id="langToggle" aria-label="Switch language">EN</button>
-        <button class="nav__toggle" aria-label="Ouvrir le menu" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
+<nav class="nav" id="nav"><div class="wrap nav__in">
+  <a href="#" class="brand"><span class="mk">T</span> TAG <small>Tunisian Automation Group</small></a>
+  <div class="links" id="links">
+    <a href="#services" data-i18n="nav.services">What we automate</a>
+    <a href="#pourquoi" data-i18n="nav.why">Why TAG</a>
+    <a href="#apropos" data-i18n="nav.about">About</a>
+    <button class="lang" id="lang" type="button" aria-label="Switch language"><span class="lang__en">EN</span><span class="lang__sep">/</span><span class="lang__fr">FR</span></button>
+    <a href="#contact" class="cta" data-i18n="nav.book">Book a call</a>
+  </div>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></nav>
+
+<!-- HERO -->
+<header class="hero"><div class="wrap hero__grid">
+  <div>
+    <h1 data-i18n="hero.h1">
+      <span class="l">Automate</span>
+      <span class="l">the work. <span class="mark">With AI.</span></span>
+    </h1>
+    <p class="sub" data-i18n="hero.sub">TAG builds intelligent automations for companies: documents, data, processes, and <b>elevates your teams</b> instead of drowning them in data entry.</p>
+    <div class="ctas">
+      <a href="#contact" class="btn btn--p" data-i18n="hero.cta1">Book a free call <span class="ar">→</span></a>
+      <a href="#demo" class="btn btn--g" data-i18n="hero.cta2">See the AI in action</a>
+    </div>
+    <div class="stats">
+      <div><div class="n">5</div><div class="x" data-i18n="hero.stat1">automation families</div></div>
+      <div><div class="n">AR·FR·EN</div><div class="x" data-i18n="hero.stat2">trilingual by default</div></div>
+    </div>
+  </div>
+
+  <div class="panel" id="secdemo"><div class="card" id="sx">
+    <div class="cbar"><span class="t" data-i18n="sec.bar">tag · security monitor</span><span class="live" data-i18n="sec.live"><i></i> AI LIVE</span></div>
+    <div class="seclog">
+      <div class="rh"><span class="d"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg></span><span class="h" data-i18n="sec.rh">Live threat detection</span></div>
+      <div class="stt" id="secstat" data-i18n="sec.wait">Monitoring incoming requests…</div>
+      <div class="rows">
+        <div class="r" data-i="0"><span class="rq">GET /api/orders</span><span class="stat-ok">200 OK</span></div>
+        <div class="r" data-i="1"><span class="rq">POST /checkout</span><span class="stat-ok">200 OK</span></div>
+        <div class="r" data-i="2"><span class="rq">GET /api/profile</span><span class="stat-ok">200 OK</span></div>
+        <div class="r r--bad" data-i="3"><span class="rq">POST /login ×148</span><span class="stat-bad" data-i18n="sec.badge">THREAT</span></div>
+      </div>
+      <div class="sync secalert">
+        <span class="sc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v5M12 16h.01"/></svg></span>
+        <span class="st"><strong data-i18n="sec.alert">Threat detected · email alert sent</strong><span data-i18n="sec.alertsub">Brute-force login attempt blocked</span></span>
+        <span class="sd"><span>SOC</span><span>Email</span></span>
       </div>
     </div>
-  </nav>
+  </div></div>
+</div></header>
 
-  <main>
-
-    <!-- ═══ HERO ═══ -->
-    <section class="hero" aria-label="Hero">
-      <div class="hero__bg-zellige" aria-hidden="true"></div>
-      <div class="hero__bg-glow" aria-hidden="true"></div>
-      <div class="hero__bg-grid" aria-hidden="true"></div>
-      <div class="hero__bg-noise" aria-hidden="true"></div>
-
-      <div class="container hero__inner">
-        <div class="hero__content">
-          <h1 class="hero__headline" data-i18n-html="hero-headline">
-            L'automatisation et l'IA<br>qui <span class="hero__headline--accent">font le travail</span>.
-          </h1>
-
-          <div class="hero__below-title">
-            <p class="hero__body" data-i18n="hero-body">
-              Vos équipes brûlent des heures sur des tâches que la technologie sait gérer. Pendant que d'autres présentent des stratégies, TAG construit et maintient les automatisations qui tournent vraiment chez vous : documents, données, recherche interne, outils IA sur mesure. Avec ou sans IA, selon ce qui vous sert.
-            </p>
+<!-- DOCUMENT EXTRACTION DEMO -->
+<section class="section section--alt" id="extraction-demo"><div class="wrap">
+  <div class="sec-head rv" style="text-align:center;max-width:680px;margin-inline:auto">
+    <h2 class="h2" data-i18n="ext.h2">Read any document <span class="mark">in seconds.</span></h2>
+    <p class="lead" data-i18n="ext.lead" style="margin-inline:auto">Drop in an invoice, contract or form in any language. The AI reads it, structures the data, and pushes it straight into your ERP.</p>
+  </div>
+  <div class="panel" id="demo" style="max-width:760px;margin-inline:auto"><div class="card" id="ex">
+    <div class="cbar"><span class="t" data-i18n="demo.bar">tag · extraction engine</span><span class="live" data-i18n="demo.live"><i></i> AI LIVE</span></div>
+    <div class="cbody">
+      <div class="c c--doc"><div class="cl" data-i18n="demo.received">Document received</div>
+        <div class="doc" role="img" aria-label="Invoice Sté Plastica SARL no. 2026/187">
+          <div class="inv">
+            <div class="inv__top">
+              <div class="inv__from"><span class="inv__logo">P</span><div><b>Sté Plastica SARL</b><span>Zone Industrielle · Lot 14</span></div></div>
+              <div class="inv__meta"><b>FACTURE</b><span>N° 2026/187</span><span>10/06/2026</span></div>
+            </div>
+            <div class="inv__bill">Facturé à<b>Client SARL</b></div>
+            <table class="inv__tbl">
+              <thead><tr><th>Désignation</th><th>Qté</th><th>P.U.</th><th>Montant</th></tr></thead>
+              <tbody>
+                <tr><td>Granulés PEHD</td><td>12</td><td>85,000</td><td>1 020,000</td></tr>
+                <tr><td>Film plastique</td><td>8</td><td>45,625</td><td>365,000</td></tr>
+              </tbody>
+            </table>
+            <div class="inv__tot">
+              <div><span>Total HT</span><b>1 385,000</b></div>
+              <div><span>TVA 19% + timbre</span><b>264,150</b></div>
+              <div class="inv__ttc"><span>Total TTC</span><b>1 649,150 TND</b></div>
+            </div>
           </div>
-
-          <div class="hero__ctas">
-            <a href="#contact" class="btn btn--primary">
-              <span data-i18n="hero-cta-primary">Réserver une consultation gratuite</span>
-              <span class="btn__arrow" aria-hidden="true">→</span>
-            </a>
-            <a href="#services" class="btn btn--ghost" data-i18n="hero-cta-ghost">Voir ce qu'on automatise</a>
-          </div>
-
+          <div class="scan"></div><div class="hl hl--1"></div><div class="hl hl--2"></div>
         </div>
       </div>
-
-      <div class="hero__scroll-indicator" aria-hidden="true">
-        <div class="hero__scroll-chevron"></div>
-      </div>
-    </section>
-
-    <!-- ═══ SERVICES ═══ -->
-    <section class="services" id="services" aria-labelledby="services-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="services-heading" class="section-title" data-i18n-html="svc-title">Quatre familles d'automatisations.<br>Une seule promesse : ça tourne.</h2>
-          <p class="section-body" data-i18n="svc-body">Pour les PME tunisiennes, TAG construit et maintient les automatisations qui font vraiment gagner du temps, avec ou sans IA, selon le besoin.</p>
+      <div class="c c--ai">
+        <div class="rh"><span class="d"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.7 4.6L18 8.3l-4.3 1.7L12 15l-1.7-5L6 8.3l4.3-1.7z"/><circle cx="18.5" cy="17.5" r="1.5"/></svg></span><span class="h" data-i18n="demo.reading">AI reading</span><span class="cf" data-i18n="demo.conf">98% confidence</span></div>
+        <div class="stt" id="stat">Waiting for document…</div>
+        <div class="rows">
+          <div class="r" data-i="0"><span class="k" data-i18n="demo.k0">Supplier</span><span class="v">Sté Plastica SARL <span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span></span></div>
+          <div class="r" data-i="1"><span class="k" data-i18n="demo.k1">Invoice no.</span><span class="v">2026/187 <span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span></span></div>
+          <div class="r" data-i="2"><span class="k" data-i18n="demo.k2">VAT 19% + stamp</span><span class="v">264,150 <span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span></span></div>
+          <div class="r" data-i="3"><span class="k" data-i18n="demo.k3">Total incl. tax</span><span class="v">1 649,150 TND <span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span></span></div>
         </div>
-
-        <div class="services__grid">
-
-          <!-- Factures & Comptabilité -->
-          <article class="service-card service-card--cyan">
-            <div class="service-card__glow" aria-hidden="true"></div>
-            <div class="service-card__accent"></div>
-            <div class="service-card__icon" aria-hidden="true">
-              <div class="icon-doc"></div>
-            </div>
-            <h3 class="service-card__title" data-i18n="svc1-title">Traitement de Documents</h3>
-            <p class="service-card__body" data-i18n="svc1-body">Factures, contrats, bons de commande, dossiers RH : l'IA lit, extrait et structure vos données documentaires dans le bon système, quel que soit le format.</p>
-            <ul class="service-card__features" role="list">
-              <li data-i18n="svc1-f1">PDF, scan, photo, email : tout format accepté</li>
-              <li data-i18n="svc1-f2">Export direct vers ERP, SAP ou Excel</li>
-              <li data-i18n="svc1-f3">Arabe, français, anglais, ou mélangé</li>
-            </ul>
-          </article>
-
-          <!-- Contrats & Documents Légaux -->
-          <article class="service-card service-card--violet">
-            <div class="service-card__glow" aria-hidden="true"></div>
-            <div class="service-card__accent"></div>
-            <div class="service-card__icon" aria-hidden="true">
-              <div class="icon-search"></div>
-            </div>
-            <h3 class="service-card__title" data-i18n="svc2-title">Recherche &amp; Mémoire Interne</h3>
-            <p class="service-card__body" data-i18n="svc2-body">Vos fichiers internes, manuels, politiques et rapports deviennent interrogeables en langage naturel. Vos équipes retrouvent l'information exacte en quelques secondes.</p>
-            <ul class="service-card__features" role="list">
-              <li data-i18n="svc2-f1">Recherche sémantique sur vos documents internes</li>
-              <li data-i18n="svc2-f2">Réponses précises avec sources citées</li>
-              <li data-i18n="svc2-f3">Compatible PDF, Word, Excel, emails</li>
-            </ul>
-          </article>
-
-          <!-- Logistique & Commerce -->
-          <article class="service-card service-card--emerald">
-            <div class="service-card__glow" aria-hidden="true"></div>
-            <div class="service-card__accent"></div>
-            <div class="service-card__icon" aria-hidden="true">
-              <div class="icon-pipeline"></div>
-            </div>
-            <h3 class="service-card__title" data-i18n="svc3-title">Pipelines de Données</h3>
-            <p class="service-card__body" data-i18n="svc3-body">Connectez vos sources de données : fichiers, APIs, formulaires, emails, et faites circuler l'information automatiquement vers les bons systèmes, sans intervention humaine.</p>
-            <ul class="service-card__features" role="list">
-              <li data-i18n="svc3-f1">Synchronisation entre systèmes (ERP, CRM, Excel)</li>
-              <li data-i18n="svc3-f2">Alertes et rapports automatiques</li>
-              <li data-i18n="svc3-f3">Transformations et validations de données</li>
-            </ul>
-          </article>
-
-          <!-- RH & Documents Internes -->
-          <article class="service-card service-card--gold">
-            <div class="service-card__glow" aria-hidden="true"></div>
-            <div class="service-card__accent"></div>
-            <div class="service-card__icon" aria-hidden="true">
-              <div class="icon-process"></div>
-            </div>
-            <h3 class="service-card__title" data-i18n="svc4-title">Outils IA &amp; Automatisation de Processus</h3>
-            <p class="service-card__body" data-i18n="svc4-body">Workflows d'approbation, assistants IA sur mesure, chatbots internes, processus métier automatisés. On conçoit et construit l'outil exact qu'il vous faut, avec ou sans IA.</p>
-            <ul class="service-card__features" role="list">
-              <li data-i18n="svc4-f1">Workflows et approbations automatisés</li>
-              <li data-i18n="svc4-f2">Assistants IA et chatbots sur mesure</li>
-              <li data-i18n="svc4-f3">Rapports et tableaux de bord générés</li>
-            </ul>
-          </article>
-
+        <div class="sync">
+          <span class="sc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span>
+          <span class="st"><strong data-i18n="demo.synced">Synced to your ERP · 0 re-keying</strong><span data-i18n="demo.synctax">Excel, SAP or any software</span></span>
+          <span class="sd"><span>Excel</span><span>ERP</span><span>SAP</span></span>
         </div>
-      </div>
-    </section>
-
-    <!-- ═══ WHY TAG? ═══ -->
-    <section class="why-tag" id="why-tag" aria-labelledby="why-tag-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="why-tag-heading" class="section-title" data-i18n="wtag-title">Pourquoi pas votre équipe interne ? Pourquoi pas un freelance ?</h2>
-          <p class="section-body" data-i18n="wtag-body">Ce sont les bonnes questions. Voici des réponses directes.</p>
-        </div>
-
-        <div class="why-tag__grid">
-
-          <article class="wtag-card wtag-card--cyan">
-            <div class="wtag-card__header">
-
-              <h3 class="wtag-card__title" data-i18n="wtag-c1-title">Votre équipe interne</h3>
-            </div>
-            <p class="wtag-card__situation" data-i18n="wtag-c1-sit">Vos équipes savent comment les choses fonctionnent chez vous. Mais elles ont déjà un travail à plein temps.</p>
-            <ul class="wtag-card__list" role="list">
-              <li data-i18n="wtag-c1-l1">L'automatisation prend du temps à concevoir, tester et maintenir</li>
-              <li data-i18n="wtag-c1-l2">Si la personne qui a tout construit part, le système s'arrête</li>
-              <li data-i18n="wtag-c1-l3">Les outils IA évoluent vite, se tenir à jour est un métier à part</li>
-            </ul>
-            <p class="wtag-card__tag-answer" data-i18n="wtag-c1-ans">TAG prend en charge la construction, la maintenance et l'évolution. Votre équipe garde le focus sur son cœur de métier.</p>
-          </article>
-
-          <article class="wtag-card wtag-card--violet">
-            <div class="wtag-card__header">
-
-              <h3 class="wtag-card__title" data-i18n="wtag-c2-title">Un freelance</h3>
-            </div>
-            <p class="wtag-card__situation" data-i18n="wtag-c2-sit">Les bons freelances peuvent livrer rapidement. Mais une fois la mission terminée, vous êtes souvent seul avec le code.</p>
-            <ul class="wtag-card__list" role="list">
-              <li data-i18n="wtag-c2-l1">Pas de support après livraison sauf nouveau contrat</li>
-              <li data-i18n="wtag-c2-l2">Code rarement documenté ou maintenable par quelqu'un d'autre</li>
-              <li data-i18n="wtag-c2-l3">Difficile de faire évoluer ou d'intégrer d'autres systèmes</li>
-            </ul>
-            <p class="wtag-card__tag-answer" data-i18n="wtag-c2-ans">TAG est un partenaire : disponible pour faire évoluer, corriger et adapter, même six mois après la livraison.</p>
-          </article>
-
-          <article class="wtag-card wtag-card--gold">
-            <div class="wtag-card__header">
-
-              <h3 class="wtag-card__title" data-i18n="wtag-c3-title">Ne rien faire (pour l'instant)</h3>
-            </div>
-            <p class="wtag-card__situation" data-i18n="wtag-c3-sit">Repousser l'automatisation a un coût réel, même s'il ne se voit pas sur une facture.</p>
-            <ul class="wtag-card__list" role="list">
-              <li data-i18n="wtag-c3-l1">Chaque heure de saisie manuelle est une heure non productive</li>
-              <li data-i18n="wtag-c3-l2">Les erreurs s'accumulent et coûtent du temps à corriger</li>
-              <li data-i18n="wtag-c3-l3">Vos concurrents automatisent déjà, le retard se creuse</li>
-            </ul>
-            <p class="wtag-card__tag-answer" data-i18n="wtag-c3-ans">La consultation TAG est gratuite. Vous repartez avec un diagnostic clair, même si vous ne travaillez pas avec nous.</p>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ DEMOS ═══ -->
-    <section class="demos" id="demos" aria-labelledby="demos-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="demos-heading" class="section-title" data-i18n-html="demo-title">Ce que ça donne<br>en pratique.</h2>
-          <p class="section-body" data-i18n="demo-body">Des exemples réels de ce que nous mettons en place, pour que vous voyiez exactement ce que votre équipe gagne.</p>
-        </div>
-
-        <div class="demos__grid">
-
-          <!-- TILE 1 — Factures fournisseurs -->
-          <article class="demo-tile demo-tile--violet">
-            <div class="demo-tile__canvas" aria-hidden="true">
-              <div class="demo-flow">
-                <div class="demo-flow__step">
-                  <div class="demo-flow__icon">📧</div>
-                  <span class="demo-flow__label" data-i18n="demo1-s1">Facture reçue</span>
-                </div>
-                <span class="demo-flow__arrow">→</span>
-                <div class="demo-flow__step demo-flow__step--highlight">
-                  <div class="demo-flow__icon">🤖</div>
-                  <span class="demo-flow__label" data-i18n="demo1-s2">IA extrait les données</span>
-                </div>
-                <span class="demo-flow__arrow">→</span>
-                <div class="demo-flow__step">
-                  <div class="demo-flow__icon">🗄️</div>
-                  <span class="demo-flow__label" data-i18n="demo1-s3">ERP mis à jour</span>
-                </div>
-                <span class="demo-flow__arrow">→</span>
-                <div class="demo-flow__step demo-flow__step--done">
-                  <div class="demo-flow__icon">✅</div>
-                  <span class="demo-flow__label" data-i18n="demo1-s4">Archivée</span>
-                </div>
-              </div>
-              <div class="demo-result" data-i18n="demo1-result">✓ 0 saisie manuelle, traité en 8 secondes</div>
-            </div>
-            <h3 class="demo-tile__title" data-i18n="demo1-title">Traitement de factures fournisseurs</h3>
-            <p class="demo-tile__caption" data-i18n="demo1-caption">Une facture arrive par email en PDF → l'IA la lit, peu importe le format → extrait fournisseur, montant, date → votre ERP ou SAP est mis à jour automatiquement. Aucune intervention humaine.</p>
-          </article>
-
-          <!-- TILE 2 — Bons de commande vers Excel -->
-          <article class="demo-tile demo-tile--cyan">
-            <div class="demo-tile__canvas" aria-hidden="true">
-              <div class="demo-flow">
-                <div class="demo-flow__step">
-                  <div class="demo-flow__icon">📦</div>
-                  <span class="demo-flow__label" data-i18n="demo2-s1">BC reçu</span>
-                </div>
-                <span class="demo-flow__arrow">→</span>
-                <div class="demo-flow__step demo-flow__step--highlight">
-                  <div class="demo-flow__icon">🤖</div>
-                  <span class="demo-flow__label" data-i18n="demo2-s2">Données extraites</span>
-                </div>
-                <span class="demo-flow__arrow">→</span>
-                <div class="demo-flow__step">
-                  <div class="demo-flow__icon">📊</div>
-                  <span class="demo-flow__label" data-i18n="demo2-s3">Excel mis à jour</span>
-                </div>
-                <span class="demo-flow__arrow">→</span>
-                <div class="demo-flow__step demo-flow__step--done">
-                  <div class="demo-flow__icon">🔔</div>
-                  <span class="demo-flow__label" data-i18n="demo2-s4">Alerte envoyée</span>
-                </div>
-              </div>
-              <div class="demo-result" data-i18n="demo2-result">✓ Tableau Excel à jour en temps réel</div>
-            </div>
-            <h3 class="demo-tile__title" data-i18n="demo2-title">Bons de commande vers Excel</h3>
-            <p class="demo-tile__caption" data-i18n="demo2-caption">Un bon de commande arrive (PDF, scan ou photo) → TAG extrait les lignes, quantités et références → les envoie directement dans votre fichier Excel. Votre tableau reste à jour sans aucune saisie.</p>
-          </article>
-
-          <!-- TILE 3 — Contrats & dates d'échéance -->
-          <article class="demo-tile demo-tile--emerald">
-            <div class="demo-tile__canvas" aria-hidden="true">
-              <div class="demo-flow">
-                <div class="demo-flow__step">
-                  <div class="demo-flow__icon">📋</div>
-                  <span class="demo-flow__label" data-i18n="demo3-s1">Contrat reçu</span>
-                </div>
-                <span class="demo-flow__arrow">→</span>
-                <div class="demo-flow__step demo-flow__step--highlight">
-                  <div class="demo-flow__icon">🤖</div>
-                  <span class="demo-flow__label" data-i18n="demo3-s2">Clauses identifiées</span>
-                </div>
-                <span class="demo-flow__arrow">→</span>
-                <div class="demo-flow__step">
-                  <div class="demo-flow__icon">📅</div>
-                  <span class="demo-flow__label" data-i18n="demo3-s3">Dates extraites</span>
-                </div>
-                <span class="demo-flow__arrow">→</span>
-                <div class="demo-flow__step demo-flow__step--done">
-                  <div class="demo-flow__icon">🔔</div>
-                  <span class="demo-flow__label" data-i18n="demo3-s4">Alerte créée</span>
-                </div>
-              </div>
-              <div class="demo-result" data-i18n="demo3-result">✓ Plus aucune échéance manquée</div>
-            </div>
-            <h3 class="demo-tile__title" data-i18n="demo3-title">Contrats &amp; alertes d'échéance</h3>
-            <p class="demo-tile__caption" data-i18n="demo3-caption">Un contrat est reçu → l'IA identifie les parties, montants et dates clés → les enregistre dans votre base de données → vous recevez une alerte avant chaque échéance. Aucun contrat oublié.</p>
-          </article>
-
-          <!-- TILE 4 — Documents douaniers -->
-          <article class="demo-tile demo-tile--gold">
-            <div class="demo-tile__canvas" aria-hidden="true">
-              <div class="demo-flow">
-                <div class="demo-flow__step">
-                  <div class="demo-flow__icon">🗂️</div>
-                  <span class="demo-flow__label" data-i18n="demo4-s1">Document douanier</span>
-                  <span class="demo-flow__sublabel" data-i18n="demo4-s1b">tout format</span>
-                </div>
-                <span class="demo-flow__arrow">→</span>
-                <div class="demo-flow__step demo-flow__step--highlight">
-                  <div class="demo-flow__icon">🤖</div>
-                  <span class="demo-flow__label" data-i18n="demo4-s2">Champs extraits</span>
-                  <span class="demo-flow__sublabel" data-i18n="demo4-s2b">validés</span>
-                </div>
-                <span class="demo-flow__arrow">→</span>
-                <div class="demo-flow__step demo-flow__step--done">
-                  <div class="demo-flow__icon">✅</div>
-                  <span class="demo-flow__label" data-i18n="demo4-s3">Système mis à jour</span>
-                  <span class="demo-flow__sublabel" data-i18n="demo4-s3b">dossier complet</span>
-                </div>
-              </div>
-              <div class="demo-result" data-i18n="demo4-result">✓ Dossier constitué sans saisie</div>
-            </div>
-            <h3 class="demo-tile__title" data-i18n="demo4-title">Documents douaniers &amp; logistique</h3>
-            <p class="demo-tile__caption" data-i18n="demo4-caption">Certificats d'origine, déclarations d'importation, bordereaux : chaque champ est extrait et versé dans votre système logistique automatiquement. Vos dossiers sont complets sans effort.</p>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ ROI / SAVINGS ═══ -->
-    <section class="savings" id="savings" aria-labelledby="savings-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="savings-heading" class="section-title" data-i18n-html="savings-title">Combien coûte<br><span style="color:var(--color-cyan)">chaque document traité</span> manuellement ?</h2>
-          <p class="section-body" data-i18n="savings-body">Des estimations réalistes basées sur les résultats constatés chez des entreprises similaires.</p>
-        </div>
-
-        <div class="savings__grid">
-
-          <div class="savings__card savings__card--time">
-            <div class="savings__icon">⏱️</div>
-            <div class="savings__stat">80%</div>
-            <div class="savings__stat-label" data-i18n="sav1-label">de gain de temps sur le traitement</div>
-            <p class="savings__desc" data-i18n="sav1-desc">La saisie manuelle, la ressaisie et la vérification disparaissent. Vos équipes se concentrent sur des tâches à valeur ajoutée, pas sur la saisie de données.</p>
-          </div>
-
-          <div class="savings__card savings__card--money">
-            <div class="savings__icon">💰</div>
-            <div class="savings__stat">-90%</div>
-            <div class="savings__stat-label" data-i18n="sav2-label">d'erreurs de saisie</div>
-            <p class="savings__desc" data-i18n="sav2-desc">L'IA valide et vérifie chaque champ extrait. Fini les fautes de frappe, inversions de chiffres et valeurs manquantes qui coûtent du temps à corriger.</p>
-          </div>
-
-          <div class="savings__card savings__card--roi">
-            <div class="savings__icon">📈</div>
-            <div class="savings__stat savings__stat--roi-val" data-i18n="sav3-stat">3 mois</div>
-            <div class="savings__stat-label" data-i18n="sav3-label">pour rentabiliser l'investissement</div>
-            <p class="savings__desc" data-i18n="sav3-desc">Pour la plupart des entreprises, le temps économisé sur le traitement documentaire suffit à couvrir le coût dès le premier trimestre après la mise en place.</p>
-          </div>
-
-          <div class="savings__card savings__card--docs">
-            <div class="savings__icon">📄</div>
-            <div class="savings__stat">10×</div>
-            <div class="savings__stat-label" data-i18n="sav4-label">plus rapide que manuellement</div>
-            <p class="savings__desc" data-i18n="sav4-desc">Factures, contrats, bons de commande... lus et classés automatiquement par l'IA en quelques secondes au lieu de plusieurs minutes par document.</p>
-          </div>
-
-        </div>
-
-        <div class="savings__cta">
-          <p class="savings__cta-text" data-i18n="savings-cta-text">Curieux de voir combien TAG pourrait économiser dans votre entreprise spécifiquement ?</p>
-          <a href="#contact" class="btn btn--primary">
-            <span data-i18n="savings-cta-btn">Calculer mon gain : consultation gratuite</span>
-            <span class="btn__arrow" aria-hidden="true">→</span>
-          </a>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ═══ ABOUT ═══ -->
-    <section class="about" id="about" aria-labelledby="about-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="about-heading" class="section-title" data-i18n-html="about-title">Fondé en Tunisie<br>Pour les entreprises tunisiennes.</h2>
-        </div>
-      </div>
-      <div class="container about__inner">
-        <div class="about__content">
-          <p class="about__body" data-i18n="about-body1">
-            TAG a été créé pour combler un écart réel : les entreprises tunisiennes gèrent encore d'énormes volumes de documents manuellement, alors que la technologie pour automatiser tout ça existe et est accessible. Nous l'appliquons à votre réalité.
-          </p>
-          <p class="about__body" data-i18n="about-body2">
-            Nous travaillons exclusivement avec des petites et moyennes entreprises basées en Tunisie, en arabe, en français ou en anglais selon ce qui vous convient le mieux. Pas de jargon, pas de délégation à des juniors : Yassine pilote chaque projet personnellement.
-          </p>
-          <div class="about__proofs">
-            <div class="about__proof">
-              <div class="about__proof-icon about__proof-icon--cyan" aria-hidden="true"></div>
-              <div>
-                <strong data-i18n="about-p1-strong">Aucune équipe technique requise</strong>
-                <p data-i18n="about-p1-p">Vous n'avez pas besoin d'un DSI ou d'une équipe IT. Nous gérons l'intégration et formons vos équipes sur le résultat livré.</p>
-              </div>
-            </div>
-            <div class="about__proof">
-              <div class="about__proof-icon about__proof-icon--gold" aria-hidden="true"></div>
-              <div>
-                <strong data-i18n="about-p2-strong">Trilingue par défaut</strong>
-                <p data-i18n="about-p2-p">Arabe, français, anglais. Vos documents en arabe, vos contrats en français, vos factures en anglais : tout est traité.</p>
-              </div>
-            </div>
-            <div class="about__proof">
-              <div class="about__proof-icon about__proof-icon--violet" aria-hidden="true"></div>
-              <div>
-                <strong data-i18n="about-p3-strong">Résultats mesurables</strong>
-                <p data-i18n="about-p3-p">Chaque projet commence par une consultation gratuite. Vous repartez avec une feuille de route concrète, que vous travailliez avec nous ou non.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="about__visual" aria-hidden="true">
-          <div class="about__stack">
-            <div class="about__stack-card about__stack-card--cyan">
-              <div class="about__stack-tools">
-                <span>Python</span><span>OpenAI</span><span>Claude</span><span>OCR</span>
-              </div>
-            </div>
-            <div class="about__stack-card about__stack-card--gold">
-              <div class="about__stack-tools">
-                <span>SAP</span><span>Excel</span><span>ERP</span><span>API REST</span>
-              </div>
-            </div>
-            <div class="about__stack-card about__stack-card--violet">
-              <div class="about__stack-tools">
-                <span>PDF</span><span>JPEG</span><span>PNG</span><span>Word</span><span>Email</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ PROCESS ═══ -->
-    <section class="process" id="process" aria-labelledby="process-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="process-heading" class="section-title" data-i18n-html="proc-title">Simple<br>En 3 étapes.</h2>
-        </div>
-
-        <div class="process__steps">
-
-          <div class="process__step">
-            <div class="process__step-num" aria-hidden="true">01</div>
-            <div class="process__step-icon" aria-hidden="true">
-              <div class="picon-discover"></div>
-            </div>
-            <h3 class="process__step-title" data-i18n="proc-s1-title">Consultation gratuite</h3>
-            <p class="process__step-body" data-i18n="proc-s1-body">30 minutes avec Yassine pour identifier vos flux documentaires les plus chronophages et définir quoi automatiser en premier.</p>
-          </div>
-
-          <div class="process__connector" aria-hidden="true"></div>
-
-          <div class="process__step">
-            <div class="process__step-num" aria-hidden="true">02</div>
-            <div class="process__step-icon" aria-hidden="true">
-              <div class="picon-design"></div>
-            </div>
-            <h3 class="process__step-title" data-i18n="proc-s2-title">Proposition claire</h3>
-            <p class="process__step-body" data-i18n="proc-s2-body">Vous recevez un plan détaillé avec un périmètre précis et un tarif fixe. Pas de surprises, pas d'engagement avant votre accord.</p>
-          </div>
-
-          <div class="process__connector" aria-hidden="true"></div>
-
-          <div class="process__step">
-            <div class="process__step-num" aria-hidden="true">03</div>
-            <div class="process__step-icon" aria-hidden="true">
-              <div class="picon-deploy"></div>
-            </div>
-            <h3 class="process__step-title" data-i18n="proc-s3-title">Livraison &amp; formation</h3>
-            <p class="process__step-body" data-i18n="proc-s3-body">Nous mettons en place la solution et formons votre équipe. Nous restons disponibles jusqu'à ce que tout soit parfaitement maîtrisé.</p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ FAQ ═══ -->
-    <section class="faq" id="faq" aria-labelledby="faq-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="faq-heading" class="section-title" data-i18n="faq-title">Vos questions, nos réponses.</h2>
-          <p class="section-body" data-i18n="faq-body">Des réponses directes et honnêtes, sans jargon.</p>
-        </div>
-
-        <div class="faq__list">
-
-          <details class="faq__item">
-            <summary class="faq__q" data-i18n="faq-q1">Mes documents en arabe sont-ils pris en charge ?</summary>
-            <div class="faq__a">
-              <p data-i18n="faq-a1">Oui. Notre solution traite les documents en arabe, en français et en anglais. Les documents en format mixte (arabe + français sur la même page, par exemple) sont également gérés. Vos factures en arabe, bons de commande en français, contrats en anglais : tout est accepté.</p>
-            </div>
-          </details>
-
-          <details class="faq__item">
-            <summary class="faq__q" data-i18n="faq-q2">Faut-il avoir une équipe technique pour travailler avec vous ?</summary>
-            <div class="faq__a">
-              <p data-i18n="faq-a2">Pas du tout. Vous n'avez pas besoin d'un DSI ni d'une équipe IT. Nous gérons l'intégration avec votre ERP ou votre Excel, et nous formons vos équipes sur le résultat livré. L'objectif : que votre équipe soit autonome dès la mise en production.</p>
-            </div>
-          </details>
-
-          <details class="faq__item">
-            <summary class="faq__q" data-i18n="faq-q3">Combien ça coûte ?</summary>
-            <div class="faq__a">
-              <p data-i18n="faq-a3">La consultation de découverte est toujours gratuite. Après avoir compris votre besoin, vous recevez une proposition écrite avec un périmètre et un prix fixes, avant de vous engager. Pas de frais cachés, pas de mauvaises surprises.</p>
-            </div>
-          </details>
-
-          <details class="faq__item">
-            <summary class="faq__q" data-i18n="faq-q4">En combien de temps vais-je voir des résultats ?</summary>
-            <div class="faq__a">
-              <p data-i18n="faq-a4">Pour le traitement documentaire, les premiers résultats sont visibles dès la première semaine après la mise en place. La configuration initiale prend 2 à 5 jours selon la complexité et le volume de vos documents.</p>
-            </div>
-          </details>
-
-          <details class="faq__item">
-            <summary class="faq__q" data-i18n="faq-q5">Avec qui travaillez-vous ?</summary>
-            <div class="faq__a">
-              <p data-i18n="faq-a5">Exclusivement avec des petites et moyennes entreprises basées en Tunisie. Ce choix nous permet de maintenir des tarifs adaptés au marché local, d'être disponibles dans vos fuseaux horaires et de travailler dans votre langue.</p>
-            </div>
-          </details>
-
-          <details class="faq__item">
-            <summary class="faq__q" data-i18n="faq-q6">Est-ce que mes données restent confidentielles ?</summary>
-            <div class="faq__a">
-              <p data-i18n="faq-a6">Oui. Vos documents sont traités en toute confidentialité. Nous ne stockons aucun document au-delà de la durée nécessaire au traitement. Un accord de confidentialité (NDA) peut être signé avant même de commencer la consultation si vous le souhaitez.</p>
-            </div>
-          </details>
-
-          <details class="faq__item">
-            <summary class="faq__q" data-i18n="faq-q7">Que se passe-t-il si le projet ne correspond pas à mes attentes ?</summary>
-            <div class="faq__a">
-              <p data-i18n="faq-a7">Le travail payant ne commence qu'après une proposition écrite que vous avez validée. Si le périmètre évolue, nous l'ajustons ensemble avant d'avancer. Pas d'engagement long, pas de renouvellement automatique.</p>
-            </div>
-          </details>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ BOOKING ═══ -->
-    <section class="booking" id="contact" aria-labelledby="booking-heading">
-      <div class="booking__bg-zellige" aria-hidden="true"></div>
-      <div class="booking__glow" aria-hidden="true"></div>
-
-      <div class="container booking__inner">
-
-        <div class="booking__header">
-          <h2 id="booking-heading" class="section-title" data-i18n-html="book-title">Parlez au Fondateur<br><span class="booking__title-accent">Pas à un Commercial.</span></h2>
-          <p class="booking__subtitle" data-i18n="book-subtitle">Yassine prend chaque première consultation personnellement. 30 minutes, sans argumentaire, sans engagement, juste de la clarté.</p>
-        </div>
-
-        <div class="booking__card">
-
-          <div class="booking__profile">
-            <div class="booking__avatar-wrap">
-              <div class="booking__avatar">YD</div>
-              <div class="booking__avatar-ring" aria-hidden="true"></div>
-              <div class="booking__avatar-ring booking__avatar-ring--2" aria-hidden="true"></div>
-            </div>
-
-            <div class="booking__profile-text">
-              <h3 class="booking__name">Yassine Dkhaili</h3>
-              <p class="booking__role" data-i18n="book-role">Co-Fondateur &amp; PDG</p>
-              <blockquote class="booking__quote" data-i18n="book-quote">
-                "Je prends chaque premier appel moi-même. Je veux voir vos documents avant de recommander quoi que ce soit."
-              </blockquote>
-            </div>
-
-            <div class="booking__live">
-              <span class="booking__dot" aria-hidden="true"></span>
-              <span data-i18n="book-live">Disponible pour des consultations cette semaine</span>
-            </div>
-          </div>
-
-          <div class="booking__divider" aria-hidden="true"></div>
-
-          <div class="booking__action">
-            <div class="booking__details">
-              <div class="booking__detail">
-                <span class="booking__detail-num booking__detail-num--cyan">01</span>
-                <div>
-                  <strong data-i18n="book-d1-strong">Identifier vos flux documentaires les plus coûteux</strong>
-                  <p data-i18n="book-d1-p">Nous cartographions ensemble vos processus pour trouver les documents qui prennent le plus de temps à traiter manuellement.</p>
-                </div>
-              </div>
-              <div class="booking__detail">
-                <span class="booking__detail-num booking__detail-num--gold">02</span>
-                <div>
-                  <strong data-i18n="book-d2-strong">Voir une démonstration avec vos propres documents</strong>
-                  <p data-i18n="book-d2-p">Si vous avez un exemple de facture ou bon de commande, on peut faire une démo en direct pendant l'appel.</p>
-                </div>
-              </div>
-              <div class="booking__detail">
-                <span class="booking__detail-num booking__detail-num--violet">03</span>
-                <div>
-                  <strong data-i18n="book-d3-strong">Repartir avec une feuille de route</strong>
-                  <p data-i18n="book-d3-p">Une prochaine étape concrète, que vous travailliez avec nous ou non.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="booking__meta">
-              <span class="booking__pill" data-i18n="book-pill1">⏱ 30 minutes</span>
-              <span class="booking__pill" data-i18n="book-pill2">☁ Google Meet</span>
-              <span class="booking__pill" data-i18n="book-pill3">🆓 Gratuit</span>
-            </div>
-
-            <button
-              class="btn btn--booking"
-              onclick="Calendly.initPopupWidget({url:'https://calendly.com/yassine-dkhaili-tunisian-automation/30min'});return false;"
-              aria-label="Ouvrir le calendrier pour réserver une consultation avec Yassine"
-            >
-              <span data-i18n="book-cta">Réserver une consultation gratuite</span>
-              <span class="btn__arrow" aria-hidden="true">→</span>
-            </button>
-
-            <p class="booking__fallback">
-              <span data-i18n="book-fallback">Préférez-vous l'email ?</span>
-              <a href="mailto:yassine.dkhaili@tunisian-automation.com?subject=Demande%20de%20consultation" class="booking__fallback-link">
-                yassine.dkhaili@tunisian-automation.com
-              </a>
-            </p>
-          </div>
-
-        </div>
-
-        <div class="booking__footer-meta">
-          <span data-i18n="book-meta1">📍 Tunis, Tunisie</span>
-          <span data-i18n="book-meta2">🇹🇳 Clients tunisiens uniquement</span>
-          <span data-i18n="book-meta3">⚡ Réponse en 24 heures</span>
-          <span data-i18n="book-meta4">🔒 Zéro spam</span>
-        </div>
-
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ═══ FOOTER ═══ -->
-  <footer class="footer" aria-label="Site footer">
-    <div class="container footer__inner">
-      <div class="footer__brand">
-        <span class="footer__logo">TAG</span>
-        <p class="footer__tagline" data-i18n="foot-tagline">Automatisation pour les PME tunisiennes.</p>
-      </div>
-      <nav class="footer__nav" aria-label="Footer navigation">
-        <a href="#services" class="footer__link" data-i18n="foot-services">Nos services</a>
-        <a href="#about" class="footer__link" data-i18n="foot-about">À propos</a>
-        <a href="#process" class="footer__link" data-i18n="foot-process">Comment ça marche</a>
-        <a href="#faq" class="footer__link" data-i18n="foot-faq">FAQ</a>
-        <a href="#contact" class="footer__link" data-i18n="foot-contact">Contact</a>
-      </nav>
-      <div class="footer__right">
-        <p class="footer__copy" data-i18n="foot-copy">© 2026 Tunisian Automation Group</p>
-        <p class="footer__made" data-i18n-html="foot-made">Fait avec précision en <span class="t-gold">Tunisie</span> 🇹🇳</p>
       </div>
     </div>
-  </footer>
+  </div></div>
+</div></section>
 
-  <a href="https://wa.me/4915205429559?text=Bonjour%2C%20j%27ai%20vu%20le%20site%20TAG%20et%20j%27aimerais%20en%20savoir%20plus%20sur%20ce%20que%20vous%20automatisez."
-     class="wa-fab"
-     id="waFab"
-     target="_blank"
-     rel="noopener"
-     aria-label="Discuter sur WhatsApp">
-    <svg class="wa-fab__icon" viewBox="0 0 24 24" aria-hidden="true">
-      <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
-    </svg>
-    <span class="wa-fab__label" data-i18n="wa-fab-label">WhatsApp</span>
-  </a>
+<!-- CAPABILITIES -->
+<section class="section" id="services"><div class="wrap">
+  <div class="sec-head rv">
+    <h2 class="h2" data-i18n="cap.h2">Five families of automation,<br>powered by <span class="mark">AI.</span></h2>
+    <p class="lead" data-i18n="cap.lead">Built, integrated and maintained by TAG. Document extraction is just the start: here's the full scope.</p>
+  </div>
+  <div class="caps">
+    <article class="cap rv">
+      <div class="cap__top"><span class="cap__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M12 9v3"/><path d="M12 15h.01"/></svg></span><span class="cap__n" data-i18n="cap0.n">Cybersecurity</span></div>
+      <h3 data-i18n="cap0.h">Cyberattacks detected before they hit</h3>
+      <p data-i18n="cap0.p">A system we integrate inspects every incoming request, and the moment a signal looks like a cyberattack it automatically sends you an alert, so you're informed in real time.</p>
+      <ul class="cap__f" data-i18n="cap0.f"><li>Every request checked in real time</li><li>Instant email alert on a threat signal</li><li>Automatic log of suspicious activity</li></ul>
+    </article>
+    <article class="cap rv">
+      <div class="cap__top"><span class="cap__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h5M10 17h5"/></svg></span><span class="cap__n" data-i18n="cap1.n">Documents</span></div>
+      <h3 data-i18n="cap1.h">Your documents read &amp; structured by AI</h3>
+      <p data-i18n="cap1.p">We develop a low-code AI document processing platform: a pre-trained solution that reads and extracts data from your documents in seconds, with 90%+ recognition accuracy out of the box for every type of document, from invoices to identity documents. It also taps into process intelligence: by harnessing the data in your business processes, you get actionable insights for better decisions and smarter automation investments.</p>
+      <ul class="cap__f" data-i18n="cap1.f"><li>90%+ recognition accuracy, out of the box</li><li>Every document type, from invoices to IDs</li><li>Process intelligence for actionable insights</li></ul>
+    </article>
+    <article class="cap rv">
+      <div class="cap__top"><span class="cap__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="M16 16l4.5 4.5"/></svg></span><span class="cap__n" data-i18n="cap2.n">Internal search</span></div>
+      <h3 data-i18n="cap2.h">Your entire company memory, searchable</h3>
+      <p data-i18n="cap2.p">Your files, manuals and reports become searchable in natural language. The AI answers precisely, with the source cited.</p>
+      <ul class="cap__f" data-i18n="cap2.f"><li>Semantic search across your documents</li><li>Sourced answers, never made up</li><li>PDF, Word, Excel, emails</li></ul>
+    </article>
+    <article class="cap rv">
+      <div class="cap__top"><span class="cap__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><path d="M7 6h4a5 5 0 0 1 5 5M7 18h4a5 5 0 0 0 5-5"/></svg></span><span class="cap__n" data-i18n="cap3.n">Data pipelines</span></div>
+      <h3 data-i18n="cap3.h">Your software finally talking to each other</h3>
+      <p data-i18n="cap3.p">Files, APIs, forms, emails: information flows automatically to the right systems, with no human intervention.</p>
+      <ul class="cap__f" data-i18n="cap3.f"><li>Synchronization between systems</li><li>Automatic alerts and reports</li><li>Transformations &amp; validations</li></ul>
+    </article>
+    <article class="cap rv">
+      <div class="cap__top"><span class="cap__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M4 12h6M4 17h9"/><path d="M15 6.5l2 2 3.5-3.5"/></svg></span><span class="cap__n" data-i18n="cap4.n">AI tools &amp; assistants</span></div>
+      <h3 data-i18n="cap4.h">The custom assistant you're missing</h3>
+      <p data-i18n="cap4.p">Approval workflows, AI assistants, internal chatbots, business processes: we design the exact tool you need.</p>
+      <ul class="cap__f" data-i18n="cap4.f"><li>Automated workflows &amp; approvals</li><li>AI assistants &amp; internal chatbots</li><li>Generated dashboards</li></ul>
+    </article>
+  </div>
+  <div class="caps-cta rv"><a href="solutions.html" class="btn btn--acc" data-i18n="cap.cta">Explore all automation solutions <span class="ar">→</span></a></div>
+</div></section>
 
-  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+<!-- COMPARISON -->
+<section class="section section--alt" id="pourquoi"><div class="wrap">
+  <div class="sec-head rv">
+    <h2 class="h2" data-i18n="cmp.h2">Why not your team?<br>Why not a <span class="mark">freelancer?</span></h2>
+    <p class="lead" data-i18n="cmp.lead">Fair questions. Here are direct answers.</p>
+  </div>
+  <div class="cmp-scroll rv"><div class="cmp">
+    <div class="crow crow--head" data-i18n="cmp.head">
+      <div class="cc"></div><div class="cc">In-house team</div><div class="cc">Freelancer</div><div class="cc cc--tag"><b>TAG</b></div>
+    </div>
+    <div class="crow" data-i18n="cmp.r1"><div class="cc">Builds the automation</div><div class="cc" data-c="Team"><span class="mid">in spare time</span></div><div class="cc" data-c="Freelancer"><span class="yes">✓</span></div><div class="cc cc--tag" data-c="TAG"><span class="yes">✓</span></div></div>
+    <div class="crow" data-i18n="cmp.r2"><div class="cc">Maintains it over time</div><div class="cc" data-c="Team"><span class="no">✗</span>&nbsp;<span class="mid">if the person leaves</span></div><div class="cc" data-c="Freelancer"><span class="no">✗</span></div><div class="cc cc--tag" data-c="TAG"><span class="yes">✓</span></div></div>
+    <div class="crow" data-i18n="cmp.r3"><div class="cc">Documented &amp; handoverable</div><div class="cc" data-c="Team"><span class="mid">varies</span></div><div class="cc" data-c="Freelancer"><span class="no">✗</span></div><div class="cc cc--tag" data-c="TAG"><span class="yes">✓</span></div></div>
+    <div class="crow" data-i18n="cmp.r4"><div class="cc">Available 6 months later</div><div class="cc" data-c="Team"><span class="yes">✓</span></div><div class="cc" data-c="Freelancer"><span class="no">✗</span>&nbsp;<span class="mid">new contract</span></div><div class="cc cc--tag" data-c="TAG"><span class="yes">✓</span></div></div>
+    <div class="crow" data-i18n="cmp.r5"><div class="cc">Keeps up with AI</div><div class="cc" data-c="Team"><span class="no">✗</span>&nbsp;<span class="mid">not their job</span></div><div class="cc" data-c="Freelancer"><span class="mid">depends on the person</span></div><div class="cc cc--tag" data-c="TAG"><span class="yes">✓</span></div></div>
+    <div class="cfoot" data-i18n="cmp.foot">And either way: <b>the consultation is free</b>, you leave with a clear diagnosis, even if you don't work with us.</div>
+  </div></div>
+</div></section>
 
-  <script>
-  (function () {
+<!-- FOUNDER / ABOUT -->
+<section class="section" id="apropos"><div class="wrap">
+  <div class="sec-head rv">
+    <h2 class="h2" data-i18n="fnd.h2">Built to last.<br>Led by our <span class="mark">team.</span></h2>
+  </div>
+  <div class="founder">
+    <div class="fcard rv">
+      <div class="fcard__top"><span class="fav">T</span><div><h4>TAG team</h4><div class="role" data-i18n="role.a">Technical team</div></div></div>
+      <blockquote class="fq" data-i18n="fnd.quote">“Our team takes every first call personally. We want to see your documents and processes before recommending anything.”</blockquote>
+    </div>
+    <div class="proofs rv">
+      <div class="proof"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><div data-i18n="fnd.p1"><strong>No technical team required</strong><p>No IT department or tech team needed. We handle the integration and train your teams on the result.</p></div></div>
+      <div class="proof"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14M5 12h9M5 16h14"/></svg></span><div data-i18n="fnd.p2"><strong>Trilingual by default</strong><p>Your documents in Arabic, contracts in French, invoices in English: the AI handles it all.</p></div></div>
+      <div class="proof"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9"/><path d="M21 3v6h-6"/></svg></span><div data-i18n="fnd.p3"><strong>Built AND maintained</strong><p>We don't deliver then vanish. We stay to evolve and fix it over time.</p></div></div>
+    </div>
+  </div>
+</div></section>
 
-    /* ── Translations ── */
-    var i18n = {
-      fr: {
-        'nav-services': 'Nos services',
-        'nav-demos': 'Cas d\'usage',
-        'nav-why-tag': 'Pourquoi TAG ?',
-        'nav-about': 'À propos',
-        'nav-process': 'Comment ça marche',
-        'nav-faq': 'FAQ',
-        'nav-cta': 'Réserver une consultation',
-        'hero-overline': 'TUNIS, POUR LES PME TUNISIENNES',
-        'hero-headline': 'L\'automatisation et l\'IA<br>qui <span class="hero__headline--accent">font le travail</span>.',
-        'hero-body': 'Vos équipes brûlent des heures sur des tâches que la technologie sait gérer. Pendant que d\'autres présentent des stratégies, TAG construit et maintient les automatisations qui tournent vraiment chez vous : documents, données, recherche interne, outils IA sur mesure. Avec ou sans IA, selon ce qui vous sert.',
-        'hero-cta-primary': 'Réserver une consultation gratuite',
-        'hero-cta-ghost': 'Voir ce qu\'on automatise',
-        'hero-pill1': '🇹🇳 PME tunisiennes uniquement',
-        'hero-pill2': '🗣 AR, FR, EN',
-        'hero-pill3': '👤 Piloté par le fondateur',
-        'hero-term-title': 'Automatisations TAG actives',
-        'hero-term1': '<span class="t-green">✓</span> Documents traités et structurés automatiquement',
-        'hero-term2': '<span class="t-green">✓</span> Données envoyées à votre ERP, SAP, Excel',
-        'hero-term3': '<span class="t-green">✓</span> Recherche intelligente sur vos fichiers internes',
-        'hero-term4': '<span class="t-green">✓</span> Processus métier automatisés, zéro ressaisie',
-        'svc-overline': 'CE QUE TAG CONSTRUIT',
-        'svc-title': 'Quatre familles d\'automatisations.<br>Une seule promesse : ça tourne.',
-        'svc-body': 'Pour les PME tunisiennes, TAG construit et maintient les automatisations qui font vraiment gagner du temps, avec ou sans IA, selon le besoin.',
-        'svc1-title': 'Traitement de Documents',
-        'svc1-body': 'Factures, contrats, bons de commande, dossiers RH : l\'IA lit, extrait et structure vos données documentaires dans le bon système, quel que soit le format.',
-        'svc1-f1': 'PDF, scan, photo, email : tout format accepté',
-        'svc1-f2': 'Export direct vers ERP, SAP ou Excel',
-        'svc1-f3': 'Arabe, français, anglais, ou mélangé',
-        'svc2-title': 'Recherche & Mémoire Interne',
-        'svc2-body': 'Vos fichiers internes, manuels, politiques et rapports deviennent interrogeables en langage naturel. Vos équipes retrouvent l\'information exacte en quelques secondes.',
-        'svc2-f1': 'Recherche sémantique sur vos documents internes',
-        'svc2-f2': 'Réponses précises avec sources citées',
-        'svc2-f3': 'Compatible PDF, Word, Excel, emails',
-        'svc3-title': 'Pipelines de Données',
-        'svc3-body': 'Connectez vos sources de données : fichiers, APIs, formulaires, emails, et faites circuler l\'information automatiquement vers les bons systèmes, sans intervention humaine.',
-        'svc3-f1': 'Synchronisation entre systèmes (ERP, CRM, Excel)',
-        'svc3-f2': 'Alertes et rapports automatiques',
-        'svc3-f3': 'Transformations et validations de données',
-        'svc4-title': 'Outils IA & Automatisation de Processus',
-        'svc4-body': 'Workflows d\'approbation, assistants IA sur mesure, chatbots internes, processus métier automatisés. On conçoit et construit l\'outil exact qu\'il vous faut, avec ou sans IA.',
-        'svc4-f1': 'Workflows et approbations automatisés',
-        'svc4-f2': 'Assistants IA et chatbots sur mesure',
-        'svc4-f3': 'Rapports et tableaux de bord générés',
-        'wtag-title': 'Pourquoi pas votre équipe interne ? Pourquoi pas un freelance ?',
-        'wtag-body': 'Ce sont les bonnes questions. Voici des réponses directes.',
-        'wtag-c1-title': 'Votre équipe interne',
-        'wtag-c1-sit': 'Vos équipes savent comment les choses fonctionnent chez vous. Mais elles ont déjà un travail à plein temps.',
-        'wtag-c1-l1': 'L\'automatisation prend du temps à concevoir, tester et maintenir',
-        'wtag-c1-l2': 'Si la personne qui a tout construit part, le système s\'arrête',
-        'wtag-c1-l3': 'Les outils IA évoluent vite, se tenir à jour est un métier à part',
-        'wtag-c1-ans': 'TAG prend en charge la construction, la maintenance et l\'évolution. Votre équipe garde le focus sur son cœur de métier.',
-        'wtag-c2-title': 'Un freelance',
-        'wtag-c2-sit': 'Les bons freelances peuvent livrer rapidement. Mais une fois la mission terminée, vous êtes souvent seul avec le code.',
-        'wtag-c2-l1': 'Pas de support après livraison sauf nouveau contrat',
-        'wtag-c2-l2': 'Code rarement documenté ou maintenable par quelqu\'un d\'autre',
-        'wtag-c2-l3': 'Difficile de faire évoluer ou d\'intégrer d\'autres systèmes',
-        'wtag-c2-ans': 'TAG est un partenaire : disponible pour faire évoluer, corriger et adapter, même six mois après la livraison.',
-        'wtag-c3-title': 'Ne rien faire (pour l\'instant)',
-        'wtag-c3-sit': 'Repousser l\'automatisation a un coût réel, même s\'il ne se voit pas sur une facture.',
-        'wtag-c3-l1': 'Chaque heure de saisie manuelle est une heure non productive',
-        'wtag-c3-l2': 'Les erreurs s\'accumulent et coûtent du temps à corriger',
-        'wtag-c3-l3': 'Vos concurrents automatisent déjà, le retard se creuse',
-        'wtag-c3-ans': 'La consultation TAG est gratuite. Vous repartez avec un diagnostic clair, même si vous ne travaillez pas avec nous.',
-        'demo-overline': 'CAS D\'USAGE CONCRETS',
-        'demo-title': 'Ce que ça donne<br>en pratique.',
-        'demo-body': 'Des exemples réels de ce que nous mettons en place, pour que vous voyiez exactement ce que votre équipe gagne.',
-        'demo1-overline': 'FACTURES FOURNISSEURS',
-        'demo1-s1': 'Facture reçue', 'demo1-s2': 'IA extrait les données', 'demo1-s3': 'ERP mis à jour', 'demo1-s4': 'Archivée',
-        'demo1-result': '✓ 0 saisie manuelle, traité en 8 secondes',
-        'demo1-title': 'Traitement de factures fournisseurs',
-        'demo1-caption': 'Une facture arrive par email en PDF → l\'IA la lit, peu importe le format → extrait fournisseur, montant, date → votre ERP ou SAP est mis à jour automatiquement. Aucune intervention humaine.',
-        'demo2-overline': 'BONS DE COMMANDE',
-        'demo2-s1': 'BC reçu', 'demo2-s2': 'Données extraites', 'demo2-s3': 'Excel mis à jour', 'demo2-s4': 'Alerte envoyée',
-        'demo2-result': '✓ Tableau Excel à jour en temps réel',
-        'demo2-title': 'Bons de commande vers Excel',
-        'demo2-caption': 'Un bon de commande arrive (PDF, scan ou photo) → TAG extrait les lignes, quantités et références → les envoie directement dans votre fichier Excel. Votre tableau reste à jour sans aucune saisie.',
-        'demo3-overline': 'CONTRATS',
-        'demo3-s1': 'Contrat reçu', 'demo3-s2': 'Clauses identifiées', 'demo3-s3': 'Dates extraites', 'demo3-s4': 'Alerte créée',
-        'demo3-result': '✓ Plus aucune échéance manquée',
-        'demo3-title': 'Contrats & alertes d\'échéance',
-        'demo3-caption': 'Un contrat est reçu → l\'IA identifie les parties, montants et dates clés → les enregistre dans votre base de données → vous recevez une alerte avant chaque échéance. Aucun contrat oublié.',
-        'demo4-overline': 'DOCUMENTS DOUANIERS',
-        'demo4-s1': 'Document douanier', 'demo4-s1b': 'tout format',
-        'demo4-s2': 'Champs extraits', 'demo4-s2b': 'validés',
-        'demo4-s3': 'Système mis à jour', 'demo4-s3b': 'dossier complet',
-        'demo4-result': '✓ Dossier constitué sans saisie',
-        'demo4-title': 'Documents douaniers & logistique',
-        'demo4-caption': 'Certificats d\'origine, déclarations d\'importation, bordereaux : chaque champ est extrait et versé dans votre système logistique automatiquement. Vos dossiers sont complets sans effort.',
-        'savings-overline': 'CE QUE VOUS GAGNEZ CONCRÈTEMENT',
-        'savings-title': 'Combien coûte<br><span style="color:var(--color-cyan)">chaque document traité</span> manuellement ?',
-        'savings-body': 'Des estimations réalistes basées sur les résultats constatés chez des entreprises similaires.',
-        'sav1-label': 'de gain de temps sur le traitement',
-        'sav1-desc': 'La saisie manuelle, la ressaisie et la vérification disparaissent. Vos équipes se concentrent sur des tâches à valeur ajoutée, pas sur la saisie de données.',
-        'sav2-label': 'd\'erreurs de saisie',
-        'sav2-desc': 'L\'IA valide et vérifie chaque champ extrait. Fini les fautes de frappe, inversions de chiffres et valeurs manquantes qui coûtent du temps à corriger.',
-        'sav3-stat': '3 mois',
-        'sav3-label': 'pour rentabiliser l\'investissement',
-        'sav3-desc': 'Pour la plupart des entreprises, le temps économisé sur le traitement documentaire suffit à couvrir le coût dès le premier trimestre après la mise en place.',
-        'sav4-label': 'plus rapide que manuellement',
-        'sav4-desc': 'Factures, contrats, bons de commande... lus et classés automatiquement par l\'IA en quelques secondes au lieu de plusieurs minutes par document.',
-        'savings-cta-text': 'Curieux de voir combien TAG pourrait économiser dans votre entreprise spécifiquement ?',
-        'savings-cta-btn': 'Calculer mon gain : consultation gratuite',
-        'about-overline': 'QUI NOUS SOMMES',
-        'about-title': 'Fondé en Tunisie<br>Pour les entreprises tunisiennes.',
-        'about-body1': 'TAG a été créé pour combler un écart réel : les PME tunisiennes gèrent encore d\'énormes volumes de tâches répétitives (documents, données, processus), alors que la technologie pour automatiser tout ça existe. Notre métier, c\'est de l\'appliquer à votre réalité, en local, dans votre langue.',
-        'about-body2': 'Nous travaillons exclusivement avec des petites et moyennes entreprises basées en Tunisie, en arabe, en français ou en anglais selon ce qui vous convient le mieux. Pas de jargon, pas de délégation à des juniors : Yassine pilote chaque projet personnellement.',
-        'about-p1-strong': 'Aucune équipe technique requise',
-        'about-p1-p': 'Vous n\'avez pas besoin d\'un DSI ou d\'une équipe IT. Nous gérons l\'intégration et formons vos équipes sur le résultat livré.',
-        'about-p2-strong': 'Trilingue par défaut',
-        'about-p2-p': 'Arabe, français, anglais. Vos documents en arabe, vos contrats en français, vos factures en anglais : tout est traité.',
-        'about-p3-strong': 'Résultats mesurables',
-        'about-p3-p': 'Chaque projet commence par une consultation gratuite. Vous repartez avec une feuille de route concrète, que vous travailliez avec nous ou non.',
-        'about-stack1': 'IA & EXTRACTION',
-        'about-stack2': 'INTÉGRATIONS',
-        'about-stack3': 'FORMATS SUPPORTÉS',
-        'proc-overline': 'COMMENT ÇA MARCHE',
-        'proc-title': 'Simple<br>En 3 étapes.',
-        'proc-s1-title': 'Consultation gratuite',
-        'proc-s1-body': '30 minutes avec Yassine pour identifier vos processus les plus chronophages et définir quoi automatiser en premier.',
-        'proc-s2-title': 'Proposition claire',
-        'proc-s2-body': 'Vous recevez un plan détaillé avec un périmètre précis et un tarif fixe. Pas de surprises, pas d\'engagement avant votre accord.',
-        'proc-s3-title': 'Livraison & formation',
-        'proc-s3-body': 'Nous mettons en place la solution et formons votre équipe. Nous restons disponibles jusqu\'à ce que tout soit parfaitement maîtrisé.',
-        'faq-overline': 'QUESTIONS FRÉQUENTES',
-        'faq-title': 'Vos questions, nos réponses.',
-        'faq-body': 'Des réponses directes et honnêtes, sans jargon.',
-        'faq-q1': 'Mes documents en arabe sont-ils pris en charge ?',
-        'faq-a1': 'Oui. Notre solution traite les documents en arabe, en français et en anglais. Les documents en format mixte (arabe + français sur la même page, par exemple) sont également gérés. Vos factures en arabe, bons de commande en français, contrats en anglais : tout est accepté.',
-        'faq-q2': 'Faut-il avoir une équipe technique pour travailler avec vous ?',
-        'faq-a2': 'Pas du tout. Vous n\'avez pas besoin d\'un DSI ni d\'une équipe IT. Nous gérons l\'intégration avec votre ERP ou votre Excel, et nous formons vos équipes sur le résultat livré. L\'objectif : que votre équipe soit autonome dès la mise en production.',
-        'faq-q3': 'Combien ça coûte ?',
-        'faq-a3': 'La consultation de découverte est toujours gratuite. Après avoir compris votre besoin, vous recevez une proposition écrite avec un périmètre et un prix fixes, avant de vous engager. Pas de frais cachés, pas de mauvaises surprises.',
-        'faq-q4': 'En combien de temps vais-je voir des résultats ?',
-        'faq-a4': 'Cela dépend du périmètre et de la complexité. La plupart des projets se déroulent par étapes : pendant la consultation gratuite, on définit ensemble ce qui peut être livré rapidement et ce qui demandera plus de temps. Vous repartez avec un calendrier réaliste, pas une promesse en l\'air.',
-        'faq-q5': 'Avec qui travaillez-vous ?',
-        'faq-a5': 'Exclusivement avec des petites et moyennes entreprises basées en Tunisie. Ce choix nous permet de maintenir des tarifs adaptés au marché local, d\'être disponibles dans vos fuseaux horaires et de travailler dans votre langue.',
-        'faq-q6': 'Est-ce que mes données restent confidentielles ?',
-        'faq-a6': 'Oui. Vos documents sont traités en toute confidentialité. Nous ne stockons aucun document au-delà de la durée nécessaire au traitement. Un accord de confidentialité (NDA) peut être signé avant même de commencer la consultation si vous le souhaitez.',
-        'faq-q7': 'Que se passe-t-il si le projet ne correspond pas à mes attentes ?',
-        'faq-a7': 'Le travail payant ne commence qu\'après une proposition écrite que vous avez validée. Si le périmètre évolue, nous l\'ajustons ensemble avant d\'avancer. Pas d\'engagement long, pas de renouvellement automatique.',
-        'book-overline': 'PLANIFIER UNE CONSULTATION',
-        'book-title': 'Parlez au Fondateur<br><span class="booking__title-accent">Pas à un Commercial.</span>',
-        'book-subtitle': 'Yassine prend chaque première consultation personnellement. 30 minutes, sans argumentaire, sans engagement, juste de la clarté.',
-        'book-role': 'Co-Fondateur & PDG',
-        'book-quote': '"Je prends chaque premier appel moi-même. Je veux voir vos documents avant de recommander quoi que ce soit."',
-        'book-live': 'Disponible pour des consultations cette semaine',
-        'book-action-label': 'EN 30 MINUTES VOUS ALLEZ',
-        'book-d1-strong': 'Identifier vos processus les plus coûteux',
-        'book-d1-p': 'Nous cartographions ensemble vos processus pour trouver ce qui prend le plus de temps : documents, données, ou workflows répétitifs.',
-        'book-d2-strong': 'Voir une démonstration adaptée à votre cas',
-        'book-d2-p': 'Si vous avez un exemple de document ou de processus, on peut faire une démo en direct pendant l\'appel.',
-        'book-d3-strong': 'Repartir avec une feuille de route',
-        'book-d3-p': 'Une prochaine étape concrète, que vous travailliez avec nous ou non.',
-        'book-pill1': '⏱ 30 minutes',
-        'book-pill2': '☁ Google Meet',
-        'book-pill3': '🆓 Gratuit',
-        'book-cta': 'Réserver une consultation gratuite',
-        'book-fallback': 'Préférez-vous l\'email ?',
-        'book-meta1': '📍 Tunis, Tunisie',
-        'book-meta2': '🇹🇳 Clients tunisiens uniquement',
-        'book-meta3': '⚡ Réponse en 24 heures',
-        'book-meta4': '🔒 Zéro spam',
-        'foot-tagline': 'Automatisation pour les PME tunisiennes.',
-        'foot-services': 'Nos services',
-        'foot-about': 'À propos',
-        'foot-process': 'Comment ça marche',
-        'foot-faq': 'FAQ',
-        'foot-contact': 'Contact',
-        'foot-copy': '© 2026 Tunisian Automation Group',
-        'foot-made': 'Fait avec précision en <span class="t-gold">Tunisie</span> 🇹🇳',
-        'wa-fab-label': 'WhatsApp',
-        'wa-fab-aria': 'Discuter sur WhatsApp'
-      },
-      en: {
-        'nav-services': 'Our Services',
-        'nav-demos': 'Use Cases',
-        'nav-why-tag': 'Why TAG?',
-        'nav-about': 'About',
-        'nav-process': 'How it works',
-        'nav-faq': 'FAQ',
-        'nav-cta': 'Book a Call',
-        'hero-overline': 'TUNIS, FOR TUNISIAN SMES',
-        'hero-headline': 'Automation and AI<br>that <span class="hero__headline--accent">actually do the work</span>.',
-        'hero-body': 'Your teams burn hours on tasks technology can handle. While others present strategies, TAG builds and maintains the automations that actually run in your business: documents, data, internal search, custom AI tools. With or without AI, based on what serves you.',
-        'hero-cta-primary': 'Book a Free Call',
-        'hero-cta-ghost': 'See What We Automate',
-        'hero-pill1': '🇹🇳 Tunisian SMBs only',
-        'hero-pill2': '🗣 AR, FR, EN',
-        'hero-pill3': '👤 Founder-led',
-        'hero-term-title': 'TAG automations running',
-        'hero-term1': '<span class="t-green">✓</span> Documents processed and structured automatically',
-        'hero-term2': '<span class="t-green">✓</span> Data pushed to your ERP, SAP, Excel',
-        'hero-term3': '<span class="t-green">✓</span> Smart search across your internal files',
-        'hero-term4': '<span class="t-green">✓</span> Business processes automated, zero re-entry',
-        'svc-overline': 'WHAT TAG BUILDS',
-        'svc-title': 'Four families of automation.<br>One promise: they run.',
-        'svc-body': 'For Tunisian SMBs, TAG builds and maintains automations that genuinely save time, with or without AI, depending on need.',
-        'svc1-title': 'Document Processing',
-        'svc1-body': 'Invoices, contracts, purchase orders, HR files: AI reads, extracts and structures your document data into the right system, whatever the format.',
-        'svc1-f1': 'PDF, scan, photo, email : any format accepted',
-        'svc1-f2': 'Direct export to ERP, SAP or Excel',
-        'svc1-f3': 'Arabic, French, English, or mixed',
-        'svc2-title': 'Internal Search & Memory',
-        'svc2-body': 'Your internal files, manuals, policies and reports become searchable in plain language. Your team finds the exact information in seconds.',
-        'svc2-f1': 'Semantic search over your internal documents',
-        'svc2-f2': 'Precise answers with cited sources',
-        'svc2-f3': 'Works with PDF, Word, Excel, emails',
-        'svc3-title': 'Data Pipelines',
-        'svc3-body': 'Connect your data sources: files, APIs, forms, emails, and move information automatically to the right systems, without human involvement.',
-        'svc3-f1': 'Sync between systems (ERP, CRM, Excel)',
-        'svc3-f2': 'Automated alerts and reports',
-        'svc3-f3': 'Data transformations and validation',
-        'svc4-title': 'Custom AI & Process Automation',
-        'svc4-body': 'Approval workflows, custom AI assistants, internal chatbots, automated business processes: we design and build the exact tool you need, with or without AI.',
-        'svc4-f1': 'Automated workflows and approvals',
-        'svc4-f2': 'Custom AI assistants and chatbots',
-        'svc4-f3': 'Auto-generated reports and dashboards',
-        'wtag-title': 'Why not your internal team? Why not a freelancer?',
-        'wtag-body': 'These are the right questions. Here are straight answers.',
-        'wtag-c1-title': 'Your internal team',
-        'wtag-c1-sit': 'Your team knows how things work internally. But they already have a full-time job.',
-        'wtag-c1-l1': 'Automation takes time to design, test, and maintain',
-        'wtag-c1-l2': 'If the person who built it leaves, the system breaks',
-        'wtag-c1-l3': 'AI tools evolve fast, keeping up is a full-time job in itself',
-        'wtag-c1-ans': 'TAG handles the build, maintenance, and evolution. Your team keeps its focus on core work.',
-        'wtag-c2-title': 'A freelancer',
-        'wtag-c2-sit': 'Good freelancers can deliver quickly. But once the engagement ends, you\'re often left alone with the code.',
-        'wtag-c2-l1': 'No support after delivery unless you open a new contract',
-        'wtag-c2-l2': 'Code is rarely documented or maintainable by someone else',
-        'wtag-c2-l3': 'Hard to extend or integrate with other systems later',
-        'wtag-c2-ans': 'TAG is a partner: available to evolve, fix, and adapt, even six months after delivery.',
-        'wtag-c3-title': 'Doing nothing (for now)',
-        'wtag-c3-sit': 'Deferring automation has a real cost, even if it doesn\'t show up directly on an invoice.',
-        'wtag-c3-l1': 'Every hour of manual entry is an unproductive hour',
-        'wtag-c3-l2': 'Errors accumulate and cost time to correct',
-        'wtag-c3-l3': 'Your competitors are already automating, the gap is widening',
-        'wtag-c3-ans': 'The TAG consultation is free. You leave with a clear diagnosis, whether or not you work with us.',
-        'demo-overline': 'REAL USE CASES',
-        'demo-title': 'What it looks like<br>in practice.',
-        'demo-body': 'Real examples of what we implement, so you can see exactly what your team gains.',
-        'demo1-overline': 'SUPPLIER INVOICES',
-        'demo1-s1': 'Invoice received', 'demo1-s2': 'AI extracts data', 'demo1-s3': 'ERP updated', 'demo1-s4': 'Archived',
-        'demo1-result': '✓ 0 manual entry, processed in 8 seconds',
-        'demo1-title': 'Supplier Invoice Processing',
-        'demo1-caption': 'An invoice arrives by email as a PDF → AI reads it regardless of format → extracts supplier, amount, date → your ERP or SAP is updated automatically. No human intervention.',
-        'demo2-overline': 'PURCHASE ORDERS',
-        'demo2-s1': 'PO received', 'demo2-s2': 'Data extracted', 'demo2-s3': 'Excel updated', 'demo2-s4': 'Alert sent',
-        'demo2-result': '✓ Excel spreadsheet up to date in real time',
-        'demo2-title': 'Purchase Orders to Excel',
-        'demo2-caption': 'A purchase order arrives (PDF, scan or photo) → TAG extracts lines, quantities and references → sends them directly to your Excel file. Your spreadsheet stays current with zero manual entry.',
-        'demo3-overline': 'CONTRACTS',
-        'demo3-s1': 'Contract received', 'demo3-s2': 'Clauses identified', 'demo3-s3': 'Dates extracted', 'demo3-s4': 'Alert created',
-        'demo3-result': '✓ No more missed deadlines',
-        'demo3-title': 'Contracts & Due Date Alerts',
-        'demo3-caption': 'A contract arrives → AI identifies parties, amounts and key dates → saves them to your database → you get an alert before each deadline. No contract ever forgotten.',
-        'demo4-overline': 'CUSTOMS DOCUMENTS',
-        'demo4-s1': 'Customs document', 'demo4-s1b': 'any format',
-        'demo4-s2': 'Fields extracted', 'demo4-s2b': 'validated',
-        'demo4-s3': 'System updated', 'demo4-s3b': 'complete file',
-        'demo4-result': '✓ File completed with zero entry',
-        'demo4-title': 'Customs & Logistics Documents',
-        'demo4-caption': 'Certificates of origin, import declarations, manifests: every field extracted and fed into your logistics system automatically. Your files are complete without any effort.',
-        'savings-overline': 'WHAT YOU ACTUALLY GAIN',
-        'savings-title': 'What does<br><span style="color:var(--color-cyan)">manual document processing</span> really cost you?',
-        'savings-body': 'Realistic estimates based on results seen at similar businesses.',
-        'sav1-label': 'processing time saved',
-        'sav1-desc': 'Manual entry, re-keying and verification disappear. Your team focuses on value-added work, not data entry.',
-        'sav2-label': 'fewer data entry errors',
-        'sav2-desc': 'AI validates and cross-checks every extracted field. No more typos, transposed numbers, or missing values that cost time to correct.',
-        'sav3-stat': '3 months',
-        'sav3-label': 'to recoup your investment',
-        'sav3-desc': 'For most businesses, the time saved on document processing alone covers the cost within the first quarter after go-live.',
-        'sav4-label': 'faster than manual processing',
-        'sav4-desc': 'Invoices, contracts, purchase orders... read and filed by AI in seconds instead of several minutes per document.',
-        'savings-cta-text': 'Curious to see how much TAG could save in your specific business?',
-        'savings-cta-btn': 'Calculate my savings: free consultation',
-        'about-overline': 'WHO WE ARE',
-        'about-title': 'Built in Tunisia<br>For Tunisian businesses.',
-        'about-body1': 'TAG was created to close a real gap: Tunisian SMBs still handle enormous volumes of repetitive work manually (documents, data, processes), even though the technology to automate it all exists and is accessible. Our trade is applying it to your reality, locally, in your language.',
-        'about-body2': 'We work exclusively with small and mid-sized businesses based in Tunisia, in Arabic, French or English, whichever suits you best. No jargon, no handoffs to juniors: Yassine personally leads every project.',
-        'about-p1-strong': 'No technical team required',
-        'about-p1-p': 'You don\'t need a CTO or an IT team. We handle the integration and train your staff on the delivered result.',
-        'about-p2-strong': 'Trilingual by default',
-        'about-p2-p': 'Arabic, French, English. Your invoices in Arabic, contracts in French, purchase orders in English: all processed.',
-        'about-p3-strong': 'Measurable results',
-        'about-p3-p': 'Every project starts with a free consultation. You leave with a concrete roadmap, whether you work with us or not.',
-        'about-stack1': 'AI & EXTRACTION',
-        'about-stack2': 'INTEGRATIONS',
-        'about-stack3': 'SUPPORTED FORMATS',
-        'proc-overline': 'HOW IT WORKS',
-        'proc-title': 'Simple<br>In 3 steps.',
-        'proc-s1-title': 'Free Consultation',
-        'proc-s1-body': '30 minutes with Yassine to identify your most time-consuming processes and decide what to automate first.',
-        'proc-s2-title': 'Clear Proposal',
-        'proc-s2-body': 'You receive a detailed plan with a precise scope and fixed price. No surprises, no commitment before your approval.',
-        'proc-s3-title': 'Delivery & Training',
-        'proc-s3-body': 'We implement the solution and train your team. We stay available until everything is fully mastered.',
-        'faq-overline': 'COMMON QUESTIONS',
-        'faq-title': 'Your questions, our answers.',
-        'faq-body': 'Straight, honest answers, no jargon.',
-        'faq-q1': 'Are my documents in Arabic supported?',
-        'faq-a1': 'Yes. Our solution processes documents in Arabic, French and English. Mixed-language documents (Arabic + French on the same page, for example) are also handled. Your invoices in Arabic, purchase orders in French, contracts in English: all accepted.',
-        'faq-q2': 'Do I need a technical team to work with you?',
-        'faq-a2': 'Not at all. You don\'t need a CTO or an IT team. We handle the integration with your ERP or Excel, and train your staff on the delivered result. The goal: your team is fully autonomous from go-live.',
-        'faq-q3': 'How much does it cost?',
-        'faq-a3': 'The discovery consultation is always free. After understanding your needs, you receive a written proposal with a precise scope and fixed price, before you commit. No hidden fees, no bad surprises.',
-        'faq-q4': 'How long until I see results?',
-        'faq-a4': 'It depends on the scope and complexity. Most projects are staged: during the free consultation we define together what can be delivered quickly, and what will take longer. You leave with a realistic timeline, not a vague promise.',
-        'faq-q5': 'Who do you work with?',
-        'faq-a5': 'Exclusively small and mid-sized businesses based in Tunisia. This choice lets us keep pricing adapted to the local market, be available in your time zones, and work in your language.',
-        'faq-q6': 'Is my data kept confidential?',
-        'faq-a6': 'Yes. Your documents are handled with full confidentiality. We do not store any document beyond the time needed for processing. An NDA can be signed before even starting the consultation if you prefer.',
-        'faq-q7': 'What if the project doesn\'t meet my expectations?',
-        'faq-a7': 'Paid work only starts after a written proposal you have approved. If the scope changes, we adjust it together before moving forward. No long lock-ins, no automatic renewals.',
-        'book-overline': 'SCHEDULE A CALL',
-        'book-title': 'Talk to the Founder<br><span class="booking__title-accent">Not a Sales Rep.</span>',
-        'book-subtitle': 'Yassine takes every first call personally. 30 minutes, no pitch, no commitment, just clarity.',
-        'book-role': 'Co-Founder & CEO',
-        'book-quote': '"I take every first call myself. I want to see your documents before recommending anything."',
-        'book-live': 'Taking calls this week',
-        'book-action-label': 'IN 30 MINUTES YOU WILL',
-        'book-d1-strong': 'Identify your most costly processes',
-        'book-d1-p': 'We map your processes together to find what takes the most time: documents, data flows, or repetitive workflows.',
-        'book-d2-strong': 'See a demo tailored to your case',
-        'book-d2-p': 'If you have a sample document or process, we can run a live demo during the call.',
-        'book-d3-strong': 'Leave with a roadmap',
-        'book-d3-p': 'A concrete next step, whether you work with us or not.',
-        'book-pill1': '⏱ 30 minutes',
-        'book-pill2': '☁ Google Meet',
-        'book-pill3': '🆓 Free',
-        'book-cta': 'Book a Free Call',
-        'book-fallback': 'Prefer email?',
-        'book-meta1': '📍 Tunis, Tunisia',
-        'book-meta2': '🇹🇳 Tunisian clients only',
-        'book-meta3': '⚡ Response within 24 hours',
-        'book-meta4': '🔒 No spam, ever',
-        'foot-tagline': 'Automation for Tunisian SMBs.',
-        'foot-services': 'Our Services',
-        'foot-about': 'About',
-        'foot-process': 'How it works',
-        'foot-faq': 'FAQ',
-        'foot-contact': 'Contact',
-        'foot-copy': '© 2026 Tunisian Automation Group',
-        'foot-made': 'Made with precision in <span class="t-gold">Tunisia</span> 🇹🇳',
-        'wa-fab-label': 'WhatsApp',
-        'wa-fab-aria': 'Chat on WhatsApp'
-      }
-    };
+<!-- PROCESS -->
+<section class="section section--alt"><div class="wrap">
+  <div class="sec-head rv">
+    <h2 class="h2" data-i18n="prc.h2">Simple. In <span class="mark">4 steps.</span></h2>
+  </div>
+  <div class="steps">
+    <div class="step rv"><div class="step__n">01</div><div class="step__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 20.5l1.4-4.2A8.4 8.4 0 1 1 21 11.5z"/></svg></div><h3 data-i18n="prc.s1h">Free consultation</h3><p data-i18n="prc.s1p">30 min with our team to understand your problem and decide what's worth automating first.</p></div>
+    <div class="step rv"><div class="step__n">02</div><div class="step__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4.5v9L12 20l-8-4.5v-9z"/><path d="M12 11l8-4.5M12 11v9M12 11L4 6.5"/></svg></div><h3 data-i18n="prc.s2h">We build your solution</h3><p data-i18n="prc.s2p">Once we understand your problem, our team develops a solution tailored to it.</p></div>
+    <div class="step rv"><div class="step__n">03</div><div class="step__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3 data-i18n="prc.s3h">Try it free</h3><p data-i18n="prc.s3p">Use your solution free for a trial period, a month for example. No commitment, no pressure.</p></div>
+    <div class="step rv"><div class="step__n">04</div><div class="step__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6.5L9.5 17 4.5 12"/></svg></div><h3 data-i18n="prc.s4h">Keep it only if you love it</h3><p data-i18n="prc.s4p">If you like it and want to keep using it, that's when you start paying. We maintain and evolve it over time.</p></div>
+  </div>
+</div></section>
 
-    /* ── Language switcher ── */
-    var currentLang = 'fr';
+<!-- FAQ -->
+<section class="section"><div class="wrap">
+  <div class="sec-head rv">
+    <h2 class="h2" data-i18n="faq.h2">Your questions,<br>our <span class="mark">answers.</span></h2>
+  </div>
+  <div class="faq">
+    <details class="qa rv" data-i18n="faq.q1"><summary>Do you only do document extraction?</summary><div class="qa__a">No. Extraction is one of our five families. We also build internal search (asking your documents a question), data pipelines between your software, and custom tools: approval workflows, AI assistants, internal chatbots.</div></details>
+    <details class="qa rv" data-i18n="faq.q2"><summary>Are my documents in Arabic supported?</summary><div class="qa__a">Yes. Arabic, French, English, and even mixed-format documents. Your invoices, purchase orders and contracts are processed whatever the language.</div></details>
+    <details class="qa rv" data-i18n="faq.q3"><summary>Do I need a technical team to work with you?</summary><div class="qa__a">Not at all. No IT department or tech team needed. We handle the integration with your ERP or your Excel, and train your teams on the delivered result.</div></details>
+    <details class="qa rv" data-i18n="faq.q4"><summary>How much does it cost?</summary><div class="qa__a">The discovery consultation is always free. Then you receive a written proposal with a fixed scope and price, before you commit. No hidden fees.</div></details>
+    <details class="qa rv" data-i18n="faq.q5"><summary>Does my data stay confidential?</summary><div class="qa__a">Yes. Your documents are handled in full confidentiality, and nothing is kept beyond what's necessary. An NDA can be signed even before the consultation.</div></details>
+  </div>
+</div></section>
 
-    function applyLang(lang) {
-      var t = i18n[lang];
-      document.querySelectorAll('[data-i18n]').forEach(function (el) {
-        var key = el.getAttribute('data-i18n');
-        if (t[key] !== undefined) el.textContent = t[key];
-      });
-      document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
-        var key = el.getAttribute('data-i18n-html');
-        if (t[key] !== undefined) el.innerHTML = t[key];
-      });
-      document.documentElement.lang = lang;
-      var btn = document.getElementById('langToggle');
-      if (btn) btn.textContent = lang === 'fr' ? 'EN' : 'FR';
+<!-- BOOKING -->
+<section class="section book" id="contact"><div class="wrap">
+  <div class="sec-head rv" style="max-width:760px">
+    <h2 class="h2" data-i18n="bk.h2">Talk to our team.<br>Not a <span class="mark">salesperson.</span></h2>
+    <p class="lead" data-i18n="bk.lead">Our team takes every first consultation personally. 30 minutes, no pitch, no commitment.</p>
+  </div>
+  <div class="bgrid">
+    <div class="bprofile rv">
+      <div class="fcard__top" style="margin:0"><span class="fav">T</span><div><h4>TAG team</h4><div class="role" data-i18n="role.b">Technical team</div></div></div>
+      <blockquote class="bq" data-i18n="bk.quote">“Show us a document or a process that's wasting your time: we'll tell you live what the AI can do with it.”</blockquote>
+      <span class="blive" data-i18n="bk.live"><i></i> Available for calls this week</span>
+    </div>
+    <div class="baction rv">
+      <div class="bd"><span class="bn">01</span><div data-i18n="bk.bd1"><strong>We identify your most costly tasks</strong><p>Documents, data or workflows: we find what weighs the most.</p></div></div>
+      <div class="bd"><span class="bn">02</span><div data-i18n="bk.bd2"><strong>We show you the AI on your case</strong><p>A real example? Live demo during the call.</p></div></div>
+      <div class="bd"><span class="bn">03</span><div data-i18n="bk.bd3"><strong>You leave with a roadmap</strong><p>A concrete next step, whether you work with us or not.</p></div></div>
+      <div class="bmeta" data-i18n="bk.meta"><span><i></i> 30 minutes</span><span><i></i> Google Meet</span><span><i></i> Free</span></div>
+      <button class="bbtn" data-i18n="bk.btn" onclick="if(window.Calendly){Calendly.initPopupWidget({url:'https://calendly.com/yassine-dkhaili-tunisian-automation/30min'})}else{window.open('https://calendly.com/yassine-dkhaili-tunisian-automation/30min','_blank')}return false;">Book a free call <span class="ar">→</span></button>
+      <p class="bfall" data-i18n="bk.fall">Prefer email? <a href="mailto:yassine.dkhaili@tunisian-automation.com">yassine.dkhaili@tunisian-automation.com</a></p>
+    </div>
+  </div>
+</div></section>
 
-      var waFab = document.getElementById('waFab');
-      if (waFab) {
-        var waMsg = lang === 'fr'
-          ? 'Bonjour, j\'ai vu le site TAG et j\'aimerais en savoir plus sur ce que vous automatisez.'
-          : 'Hi, I saw the TAG site and would like to learn more about what you automate.';
-        waFab.href = 'https://wa.me/4915205429559?text=' + encodeURIComponent(waMsg);
-        if (t['wa-fab-aria']) waFab.setAttribute('aria-label', t['wa-fab-aria']);
-      }
+<footer class="foot"><div class="wrap foot__in">
+  <a href="#" class="brand"><span class="mk">T</span> TAG</a>
+  <nav class="foot__nav" data-i18n="foot.nav"><a href="#services">Services</a><a href="#pourquoi">Why TAG</a><a href="#apropos">About</a><a href="#contact">Contact</a></nav>
+  <small>© 2026 Tunisian Automation Group</small>
+</div></footer>
 
-      currentLang = lang;
-    }
+<script async src="https://assets.calendly.com/assets/external/widget.js"></script>
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>20)},{passive:true});
+  var burger=document.getElementById('burger'),links=document.getElementById('links');
+  if(burger){burger.addEventListener('click',function(){links.classList.toggle('open')});links.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){links.classList.remove('open')})});}
 
-    var langBtn = document.getElementById('langToggle');
-    if (langBtn) {
-      langBtn.addEventListener('click', function () {
-        applyLang(currentLang === 'fr' ? 'en' : 'fr');
-      });
-    }
+  /* ---- i18n: English lives in the DOM, French is provided here ---- */
+  var FR={
+    "nav.services":"Ce qu'on automatise",
+    "nav.why":"Pourquoi TAG",
+    "nav.about":"À propos",
+    "nav.book":"Réserver un appel",
+    "hero.h1":"<span class=\"l\">Automatisez</span> <span class=\"l\">le travail. <span class=\"mark\">Avec l'IA.</span></span>",
+    "hero.sub":"TAG construit des automatisations intelligentes pour les entreprises : documents, données, process, et <b>élève vos équipes</b> au lieu de les noyer dans la saisie.",
+    "hero.cta1":"Réserver un appel gratuit <span class=\"ar\">→</span>",
+    "hero.cta2":"Voir l'IA en action",
+    "hero.stat1":"familles d'automatisation",
+    "hero.stat2":"trilingue par défaut",
+    "ext.h2":"Lisez n'importe quel document <span class=\"mark\">en quelques secondes.</span>",
+    "ext.lead":"Déposez une facture, un contrat ou un formulaire dans n'importe quelle langue. L'IA le lit, structure les données et les injecte directement dans votre ERP.",
+    "sec.bar":"tag · moniteur de sécurité",
+    "sec.live":"<i></i> IA EN DIRECT",
+    "sec.rh":"Détection de menaces en direct",
+    "sec.wait":"Surveillance des requêtes entrantes…",
+    "sec.badge":"MENACE",
+    "sec.alert":"Menace détectée · alerte email envoyée",
+    "sec.alertsub":"Tentative de connexion par force brute bloquée",
+    "demo.bar":"tag · moteur d'extraction",
+    "demo.live":"<i></i> IA EN DIRECT",
+    "demo.received":"Document reçu",
+    "demo.reading":"Lecture par l'IA",
+    "demo.conf":"confiance 98%",
+    "demo.k0":"Fournisseur",
+    "demo.k1":"N° facture",
+    "demo.k2":"TVA 19% + timbre",
+    "demo.k3":"Total TTC",
+    "demo.synced":"Synchronisé avec votre ERP · 0 ressaisie",
+    "demo.synctax":"Excel, SAP ou tout autre logiciel",
+    "cap.h2":"Cinq familles d'automatisations,<br>propulsées par <span class=\"mark\">l'IA.</span>",
+    "cap.lead":"Construites, intégrées et maintenues par TAG. L'extraction de documents n'est qu'un début : voici toute l'étendue.",
+    "cap0.n":"Cybersécurité",
+    "cap0.h":"Les cyberattaques détectées avant l'impact",
+    "cap0.p":"Un système que nous intégrons inspecte chaque requête entrante, et dès qu'un signal ressemble à une cyberattaque, il vous envoie automatiquement une alerte, pour vous informer en temps réel.",
+    "cap0.f":"<li>Chaque requête vérifiée en temps réel</li><li>Alerte email instantanée en cas de signal de menace</li><li>Journal automatique des activités suspectes</li>",
+    "cap1.n":"Documents",
+    "cap1.h":"Vos documents lus &amp; structurés par l'IA",
+    "cap1.p":"Nous développons une plateforme de traitement de documents par IA en low-code : une solution pré-entraînée qui lit et extrait les données de vos documents en quelques secondes, avec plus de 90 % de précision de reconnaissance dès le départ, pour tout type de document, des factures aux pièces d'identité. Elle exploite aussi l'intelligence des processus : en tirant parti des données de vos processus métier, vous obtenez des informations exploitables pour de meilleures décisions et des investissements d'automatisation plus pertinents.",
+    "cap1.f":"<li>Plus de 90 % de précision, dès le départ</li><li>Tout type de document, des factures aux pièces d'identité</li><li>Intelligence des processus pour des informations exploitables</li>",
+    "cap2.n":"Recherche interne",
+    "cap2.h":"Toute votre mémoire d'entreprise, interrogeable",
+    "cap2.p":"Vos fichiers, manuels et rapports deviennent interrogeables en langage naturel. L'IA répond précisément, avec la source citée.",
+    "cap2.f":"<li>Recherche sémantique sur vos documents</li><li>Réponses sourcées, jamais inventées</li><li>PDF, Word, Excel, emails</li>",
+    "cap3.n":"Pipelines de données",
+    "cap3.h":"Vos logiciels qui se parlent enfin",
+    "cap3.p":"Fichiers, APIs, formulaires, emails : l'information circule automatiquement vers les bons systèmes, sans intervention humaine.",
+    "cap3.f":"<li>Synchronisation entre systèmes</li><li>Alertes et rapports automatiques</li><li>Transformations &amp; validations</li>",
+    "cap4.n":"Outils &amp; assistants IA",
+    "cap4.h":"L'assistant sur mesure qui vous manque",
+    "cap4.p":"Workflows d'approbation, assistants IA, chatbots internes, processus métier : on conçoit l'outil exact qu'il vous faut.",
+    "cap4.f":"<li>Workflows &amp; approbations automatisés</li><li>Assistants IA &amp; chatbots internes</li><li>Tableaux de bord générés</li>",
+    "cap.cta":"Explorer toutes les solutions d'automatisation <span class=\"ar\">→</span>",
+    "cmp.h2":"Pourquoi pas votre équipe ?<br>Pourquoi pas un <span class=\"mark\">freelance ?</span>",
+    "cmp.lead":"Les bonnes questions. Voici des réponses directes.",
+    "cmp.head":"<div class=\"cc\"></div><div class=\"cc\">Équipe interne</div><div class=\"cc\">Freelance</div><div class=\"cc cc--tag\"><b>TAG</b></div>",
+    "cmp.r1":"<div class=\"cc\">Construit l'automatisation</div><div class=\"cc\" data-c=\"Équipe\"><span class=\"mid\">à temps perdu</span></div><div class=\"cc\" data-c=\"Freelance\"><span class=\"yes\">✓</span></div><div class=\"cc cc--tag\" data-c=\"TAG\"><span class=\"yes\">✓</span></div>",
+    "cmp.r2":"<div class=\"cc\">La maintient dans le temps</div><div class=\"cc\" data-c=\"Équipe\"><span class=\"no\">✗</span>&nbsp;<span class=\"mid\">si la personne part</span></div><div class=\"cc\" data-c=\"Freelance\"><span class=\"no\">✗</span></div><div class=\"cc cc--tag\" data-c=\"TAG\"><span class=\"yes\">✓</span></div>",
+    "cmp.r3":"<div class=\"cc\">Documentée &amp; reprenable</div><div class=\"cc\" data-c=\"Équipe\"><span class=\"mid\">variable</span></div><div class=\"cc\" data-c=\"Freelance\"><span class=\"no\">✗</span></div><div class=\"cc cc--tag\" data-c=\"TAG\"><span class=\"yes\">✓</span></div>",
+    "cmp.r4":"<div class=\"cc\">Disponible 6 mois après</div><div class=\"cc\" data-c=\"Équipe\"><span class=\"yes\">✓</span></div><div class=\"cc\" data-c=\"Freelance\"><span class=\"no\">✗</span>&nbsp;<span class=\"mid\">nouveau contrat</span></div><div class=\"cc cc--tag\" data-c=\"TAG\"><span class=\"yes\">✓</span></div>",
+    "cmp.r5":"<div class=\"cc\">Suit l'évolution de l'IA</div><div class=\"cc\" data-c=\"Équipe\"><span class=\"no\">✗</span>&nbsp;<span class=\"mid\">métier à part</span></div><div class=\"cc\" data-c=\"Freelance\"><span class=\"mid\">selon le profil</span></div><div class=\"cc cc--tag\" data-c=\"TAG\"><span class=\"yes\">✓</span></div>",
+    "cmp.foot":"Et dans tous les cas : <b>la consultation est gratuite</b>, vous repartez avec un diagnostic clair, même sans travailler avec nous.",
+    "fnd.h2":"Bâti pour durer.<br>Piloté par notre <span class=\"mark\">équipe.</span>",
+    "role.a":"Équipe technique",
+    "fnd.quote":"« Notre équipe prend chaque premier appel personnellement. Nous voulons voir vos documents et vos process avant de recommander quoi que ce soit. »",
+    "fnd.p1":"<strong>Aucune équipe technique requise</strong><p>Pas besoin de DSI ni d'équipe IT. On gère l'intégration et on forme vos équipes sur le résultat.</p>",
+    "fnd.p2":"<strong>Trilingue par défaut</strong><p>Vos documents en arabe, contrats en français, factures en anglais : l'IA traite tout.</p>",
+    "fnd.p3":"<strong>Construit ET maintenu</strong><p>On ne livre pas puis on disparaît. On reste pour faire évoluer et corriger dans le temps.</p>",
+    "prc.h2":"Simple. En <span class=\"mark\">4 étapes.</span>",
+    "prc.s1h":"Consultation gratuite",
+    "prc.s1p":"30 min avec notre équipe pour comprendre votre problème et décider quoi automatiser en premier.",
+    "prc.s2h":"Nous développons votre solution",
+    "prc.s2p":"Une fois votre problème compris, notre équipe développe une solution sur mesure.",
+    "prc.s3h":"Essayez gratuitement",
+    "prc.s3p":"Utilisez votre solution gratuitement pendant une période d'essai, un mois par exemple. Sans engagement, sans pression.",
+    "prc.s4h":"Continuez seulement si elle vous plaît",
+    "prc.s4p":"Si elle vous plaît et que vous voulez continuer à l'utiliser, c'est là que vous commencez à payer. Nous la maintenons et la faisons évoluer dans le temps.",
+    "faq.h2":"Vos questions,<br>nos <span class=\"mark\">réponses.</span>",
+    "faq.q1":"<summary>Vous ne faites que de l'extraction de documents ?</summary><div class=\"qa__a\">Non. L'extraction est l'une de nos cinq familles. On construit aussi de la recherche interne (poser une question à vos documents), des pipelines de données entre vos logiciels, et des outils sur mesure : workflows d'approbation, assistants IA, chatbots internes.</div>",
+    "faq.q2":"<summary>Mes documents en arabe sont-ils pris en charge ?</summary><div class=\"qa__a\">Oui. Arabe, français, anglais, et même les documents en format mixte. Vos factures, bons de commande et contrats sont traités quelle que soit la langue.</div>",
+    "faq.q3":"<summary>Faut-il une équipe technique pour travailler avec vous ?</summary><div class=\"qa__a\">Pas du tout. Pas besoin de DSI ni d'équipe IT. On gère l'intégration avec votre ERP ou votre Excel, et on forme vos équipes sur le résultat livré.</div>",
+    "faq.q4":"<summary>Combien ça coûte ?</summary><div class=\"qa__a\">La consultation de découverte est toujours gratuite. Ensuite, vous recevez une proposition écrite avec un périmètre et un prix fixes, avant de vous engager. Pas de frais cachés.</div>",
+    "faq.q5":"<summary>Est-ce que mes données restent confidentielles ?</summary><div class=\"qa__a\">Oui. Vos documents sont traités en toute confidentialité, et rien n'est conservé au-delà du nécessaire. Un NDA peut être signé avant même la consultation.</div>",
+    "bk.h2":"Parlez à notre équipe.<br>Pas à un <span class=\"mark\">commercial.</span>",
+    "bk.lead":"Notre équipe prend chaque première consultation personnellement. 30 minutes, sans argumentaire, sans engagement.",
+    "role.b":"Équipe technique",
+    "bk.quote":"« Montrez-nous un document ou un process qui vous fait perdre du temps : nous vous disons en direct ce que l'IA peut en faire. »",
+    "bk.live":"<i></i> Disponible pour des appels cette semaine",
+    "bk.bd1":"<strong>On identifie vos tâches les plus coûteuses</strong><p>Documents, données ou workflows : on trouve ce qui pèse le plus.</p>",
+    "bk.bd2":"<strong>On vous montre l'IA sur votre cas</strong><p>Un exemple réel ? Démo en direct pendant l'appel.</p>",
+    "bk.bd3":"<strong>Vous repartez avec une feuille de route</strong><p>Une prochaine étape concrète, que vous travailliez avec nous ou non.</p>",
+    "bk.meta":"<span><i></i> 30 minutes</span><span><i></i> Google Meet</span><span><i></i> Gratuit</span>",
+    "bk.btn":"Réserver un appel gratuit <span class=\"ar\">→</span>",
+    "bk.fall":"Préférez l'email ? <a href=\"mailto:yassine.dkhaili@tunisian-automation.com\">yassine.dkhaili@tunisian-automation.com</a>",
+    "foot.nav":"<a href=\"#services\">Services</a><a href=\"#pourquoi\">Pourquoi TAG</a><a href=\"#apropos\">À propos</a><a href=\"#contact\">Contact</a>"
+  };
+  var TITLE={en:document.title,fr:"Tunisian Automation Group : Automatisez le travail. Avec l'IA."};
+  var DEMO={
+    en:{wait:"Waiting for document…",read:"The AI reads and understands the document…",ok:"VAT & stamp recognized · validated",integrate:"Integrating into your ERP…",done:"Integrated into your ERP.",reduced:"Integrated into your ERP."},
+    fr:{wait:"En attente du document…",read:"L’IA lit et comprend le document…",ok:"TVA & timbre reconnus · validé",integrate:"Intégration dans votre ERP…",done:"Intégré dans votre ERP.",reduced:"Intégré dans votre ERP."}
+  };
+  function D(){return DEMO[document.documentElement.lang]||DEMO.en;}
+  var EN={};
+  document.querySelectorAll('[data-i18n]').forEach(function(el){EN[el.getAttribute('data-i18n')]=el.innerHTML;});
+  function setLang(l){
+    if(l!=='fr')l='en';
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var k=el.getAttribute('data-i18n');
+      var v=(l==='fr'&&FR[k]!=null)?FR[k]:EN[k];
+      if(v!=null&&el.innerHTML!==v)el.innerHTML=v;
+    });
+    document.documentElement.lang=l;
+    document.title=TITLE[l]||TITLE.en;
+    var st=document.getElementById('stat');
+    if(st&&!/\bon\b|\bdone\b/.test((document.getElementById('ex')||{}).className||''))st.textContent=D().wait;
+    try{localStorage.setItem('tag_lang',l);}catch(e){}
+  }
+  var langBtn=document.getElementById('lang');
+  if(langBtn)langBtn.addEventListener('click',function(){setLang(document.documentElement.lang==='fr'?'en':'fr');});
+  var savedLang='en';try{savedLang=localStorage.getItem('tag_lang')||'en';}catch(e){}
 
-    applyLang(currentLang);
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var rvs=document.querySelectorAll('.rv');
+  if(reduce||!('IntersectionObserver'in window)){rvs.forEach(function(e){e.classList.add('in')})}
+  else{var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12,rootMargin:'0px 0px -50px 0px'});rvs.forEach(function(e){io.observe(e)})}
 
-    /* ── Mobile nav toggle ── */
-    var navToggle = document.querySelector('.nav__toggle');
-    var navLinks = document.querySelector('.nav__links');
-    if (navToggle && navLinks) {
-      navToggle.addEventListener('click', function () {
-        var open = navToggle.getAttribute('aria-expanded') === 'true';
-        navToggle.setAttribute('aria-expanded', String(!open));
-        navLinks.classList.toggle('nav__links--open');
-      });
-      navLinks.querySelectorAll('a').forEach(function (link) {
-        link.addEventListener('click', function () {
-          navToggle.setAttribute('aria-expanded', 'false');
-          navLinks.classList.remove('nav__links--open');
-        });
-      });
-    }
+  var ex=document.getElementById('ex'),stat=document.getElementById('stat'),T=[];
+  function at(ms,fn){T.push(setTimeout(fn,ms))}function clr(){T.forEach(clearTimeout);T=[]}
+  function type(el,txt){var i=0;el.innerHTML='<span class="c"></span>';var s=el.firstChild;(function t(){if(i<=txt.length){s.textContent=txt.slice(0,i++);T.push(setTimeout(t,20))}})()}
+  function show(s){var e=ex.querySelector(s);if(e)e.classList.add('show')}
+  function play(){
+    clr();ex.classList.remove('on','done');ex.querySelectorAll('.r,.hl').forEach(function(e){e.classList.remove('show')});
+    if(reduce){ex.classList.add('on','done');stat.textContent=D().reduced;ex.querySelectorAll('.r,.hl').forEach(function(e){e.classList.add('show')});return}
+    stat.textContent='';
+    at(300,function(){ex.classList.add('on');type(stat,D().read)});
+    at(1500,function(){show('.hl--1');show('.r[data-i="0"]')});
+    at(1880,function(){show('.r[data-i="1"]')});
+    at(2260,function(){show('.r[data-i="2"]')});
+    at(2700,function(){show('.hl--2');show('.r[data-i="3"]');type(stat,D().ok)});
+    at(3700,function(){type(stat,D().integrate)});
+    at(4800,function(){ex.classList.remove('on');ex.classList.add('done');stat.textContent=D().done});
+    at(9200,play);
+  }
+  if(ex){if('IntersectionObserver'in window){var s=false;new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!s){s=true;play()}})},{threshold:.25}).observe(ex)}else play();}
 
-    /* ── Nav shrink on scroll ── */
-    var nav = document.querySelector('.nav');
-    var onScroll = function () {
-      if (window.scrollY > 40) nav.classList.add('nav--scrolled');
-      else nav.classList.remove('nav--scrolled');
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
+  /* security monitor demo */
+  var sx=document.getElementById('sx'),secstat=document.getElementById('secstat'),ST=[];
+  var SEC={
+    en:{wait:"Monitoring incoming requests…",scan:"Inspecting traffic in real time…",detect:"Threat signal detected…",done:"Email alert sent to your team."},
+    fr:{wait:"Surveillance des requêtes entrantes…",scan:"Inspection du trafic en temps réel…",detect:"Signal de menace détecté…",done:"Alerte email envoyée à votre équipe."}
+  };
+  function SECt(){return SEC[document.documentElement.lang]||SEC.en;}
+  function sat(ms,fn){ST.push(setTimeout(fn,ms))}
+  function sshow(i){var e=sx.querySelector('.r[data-i="'+i+'"]');if(e)e.classList.add('show')}
+  function stype(el,txt){var i=0;el.innerHTML='<span class="c"></span>';var n=el.firstChild;(function t(){if(i<=txt.length){n.textContent=txt.slice(0,i++);ST.push(setTimeout(t,20))}})()}
+  function splay(){
+    ST.forEach(clearTimeout);ST=[];
+    sx.classList.remove('done');sx.querySelectorAll('.r').forEach(function(e){e.classList.remove('show')});
+    if(reduce){sx.classList.add('done');sx.querySelectorAll('.r').forEach(function(e){e.classList.add('show')});secstat.textContent=SECt().done;return}
+    secstat.textContent='';
+    sat(400,function(){stype(secstat,SECt().scan)});
+    sat(1300,function(){sshow(0)});
+    sat(1800,function(){sshow(1)});
+    sat(2300,function(){sshow(2)});
+    sat(3100,function(){stype(secstat,SECt().detect)});
+    sat(3900,function(){sshow(3);sx.classList.add('done')});
+    sat(4800,function(){secstat.textContent=SECt().done});
+    sat(9200,splay);
+  }
+  if(sx){if('IntersectionObserver'in window){var s2=false;new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!s2){s2=true;splay()}})},{threshold:.25}).observe(sx)}else splay();}
 
-    /* ── Scroll-triggered reveals ── */
-    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var revealTargets = document.querySelectorAll(
-      '.service-card, .wtag-card, .demo-tile, .about__content > *, .about__stack-card, .process__step, .faq__item'
-    );
-    revealTargets.forEach(function (el) { el.classList.add('reveal'); });
-
-    if (reduceMotion || !('IntersectionObserver' in window)) {
-      revealTargets.forEach(function (el) { el.classList.add('is-revealed'); });
-      return;
-    }
-
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-revealed');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-
-    revealTargets.forEach(function (el) { io.observe(el); });
-  })();
-  </script>
+  setLang(savedLang);
+})();
+</script>
+<script>
+(function(){
+  var prog=document.getElementById('prog');
+  if(prog)addEventListener('scroll',function(){var h=document.documentElement;var sc=h.scrollTop/((h.scrollHeight-h.clientHeight)||1);prog.style.transform='scaleX('+sc+')'},{passive:true});
+  if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var c=document.getElementById('cur'),c2=document.getElementById('cur2'),x=0,y=0,x2=0,y2=0;
+    addEventListener('pointermove',function(e){x=e.clientX;y=e.clientY;c.style.left=x+'px';c.style.top=y+'px'},{passive:true});
+    (function loop(){x2+=(x-x2)*.18;y2+=(y-y2)*.18;c2.style.left=x2+'px';c2.style.top=y2+'px';requestAnimationFrame(loop)})();
+    document.querySelectorAll('a,button,summary,.cap,.qa').forEach(function(el){el.addEventListener('mouseenter',function(){c2.classList.add('big')});el.addEventListener('mouseleave',function(){c2.classList.remove('big')})});
+  }
+})();
+</script>
 </body>
 </html>

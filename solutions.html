@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Automation solutions: Tunisian Automation Group</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Fragment+Mono&family=Noto+Kufi+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#03050B; --bg2:#060A14; --bg3:#0A101F;
+    --panel:rgba(255,255,255,.035); --panel-2:rgba(255,255,255,.06);
+    --line:rgba(255,255,255,.09); --line-soft:rgba(255,255,255,.05);
+    --txt:#F2F5FA; --txt2:#A9B3C9; --muted:#5F6B85;
+    --blue:#2E6BFF; --cyan:#54E0FF; --hot:#FF5470; --ok:#3DDC97;
+    --grad:linear-gradient(92deg,#2E6BFF 0%,#54E0FF 100%);
+    --fd:'Clash Display',sans-serif; --fb:'Satoshi',sans-serif; --fm:'Fragment Mono',monospace; --fs:'Instrument Serif',serif;
+    --ease:cubic-bezier(.16,1,.3,1); --max:1280px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{overflow-x:clip;background:var(--bg);scroll-behavior:smooth}
+  body{font-family:var(--fb);background:var(--bg);color:var(--txt);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip;width:100%;max-width:100%}
+  body::after{content:"";position:fixed;inset:0;z-index:96;pointer-events:none;opacity:.05;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  ::selection{background:var(--blue);color:#fff}
+  ::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg)}
+  ::-webkit-scrollbar-thumb{background:#1B2438;border-radius:99px}::-webkit-scrollbar-thumb:hover{background:#27334E}
+  .wrap{max-width:var(--max);margin-inline:auto;padding-inline:38px;position:relative;z-index:2}
+  .prog{position:fixed;top:0;left:0;height:2px;width:100%;z-index:90;transform-origin:0 50%;transform:scaleX(0);background:var(--grad)}
+  .cur,.cur2{position:fixed;top:0;left:0;z-index:999;pointer-events:none;border-radius:50%;display:none}
+  .cur{width:8px;height:8px;background:var(--cyan);transform:translate(-50%,-50%)}
+  .cur2{width:38px;height:38px;border:1.5px solid rgba(84,224,255,.45);transform:translate(-50%,-50%);transition:width .25s var(--ease),height .25s var(--ease),border-color .25s}
+  .cur2.big{width:64px;height:64px;border-color:rgba(84,224,255,.9)}
+  @media(pointer:fine){.cur,.cur2{display:block}}
+
+  .h2{font-family:var(--fd);font-weight:600;font-size:clamp(2.3rem,5.2vw,4.4rem);line-height:1.02;letter-spacing:-.02em}
+  .mark{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+  .lead{font-size:1.14rem;color:var(--txt2);max-width:60ch;margin-top:20px;line-height:1.66}
+  .sec-head{margin-bottom:54px;max-width:860px;position:relative;z-index:2}
+
+  .btn{font-family:var(--fb);font-weight:700;font-size:.98rem;padding:16px 30px;border-radius:999px;cursor:pointer;border:none;transition:.3s var(--ease);display:inline-flex;align-items:center;gap:10px;white-space:nowrap;position:relative;overflow:hidden}
+  .btn--acc{background:var(--grad);color:#04122E;box-shadow:0 14px 44px -12px rgba(46,107,255,.75)}
+  .btn--acc::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.5) 50%,transparent 62%);transform:translateX(-110%);transition:transform .7s var(--ease)}
+  .btn--acc:hover::after{transform:translateX(110%)}
+  .btn--acc:hover{box-shadow:0 18px 58px -12px rgba(84,224,255,.7)}
+  .btn .ar{transition:.25s var(--ease)}.btn:hover .ar{transform:translateX(4px)}
+
+  /* NAV */
+  .nav{position:fixed;inset:16px 0 auto;z-index:80;transition:.3s ease}
+  .nav__in{display:flex;align-items:center;justify-content:space-between;height:62px;padding-inline:24px;border-radius:999px;border:1px solid transparent;transition:.35s var(--ease)}
+  .nav.scrolled .nav__in{background:rgba(6,10,20,.66);border-color:var(--line);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);box-shadow:0 20px 50px -20px rgba(0,0,0,.7)}
+  .brand{display:flex;align-items:center;gap:11px;font-family:var(--fd);font-weight:700;font-size:1.25rem}
+  .brand .mk{width:32px;height:32px;border-radius:9px;background:var(--grad);color:#04122E;display:flex;align-items:center;justify-content:center;font-size:.9rem;box-shadow:0 8px 22px -8px rgba(46,107,255,.8)}
+  .brand small{font-family:var(--fm);font-weight:400;font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .links{display:flex;align-items:center;gap:26px}
+  .links .nlink{font-family:var(--fm);font-size:.72rem;letter-spacing:.06em;color:var(--txt2);transition:.2s;position:relative}
+  .links .nlink:hover{color:var(--txt)}
+  .cta{background:var(--grad);color:#04122E!important;font-weight:700;font-size:.85rem;padding:11px 21px;border-radius:999px;transition:.25s var(--ease);box-shadow:0 10px 26px -10px rgba(46,107,255,.8)}
+  .cta:hover{transform:translateY(-1px);box-shadow:0 14px 34px -10px rgba(84,224,255,.7)}
+  .lang{display:inline-flex;align-items:center;gap:4px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:7px 12px;cursor:pointer;font-family:var(--fm);font-size:.7rem;letter-spacing:.04em;color:var(--txt2);transition:.2s var(--ease)}
+  .lang:hover{border-color:rgba(84,224,255,.55);color:var(--cyan)}
+  .lang__sep{opacity:.4}
+  html[lang="en"] .lang__en,html[lang="fr"] .lang__fr{color:var(--cyan);font-weight:700}
+
+  /* HERO */
+  .shero{position:relative;overflow:hidden;padding:150px 0 48px}
+  .shero::after{content:"";position:absolute;top:-200px;right:-120px;width:820px;height:820px;border-radius:50%;background:radial-gradient(closest-side,rgba(46,107,255,.18),transparent 70%);pointer-events:none;z-index:0}
+  .shero .wrap{position:relative;z-index:2}
+  .back{display:inline-flex;align-items:center;font-family:var(--fm);font-size:.7rem;letter-spacing:.06em;color:var(--muted);margin-bottom:24px;transition:.2s}
+  .back:hover{color:var(--cyan)}
+  .shero h1{font-family:var(--fd);font-weight:600;font-size:clamp(2.6rem,6vw,5rem);line-height:1;letter-spacing:-.02em}
+
+  /* SOLUTIONS GRID */
+  .solwrap{padding:46px 0 110px;position:relative}
+  .solgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .sol{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:0;overflow:hidden;display:flex;flex-direction:column;transition:transform .4s var(--ease),box-shadow .4s,border-color .3s}
+  .sol:hover{transform:translateY(-6px);box-shadow:0 40px 80px -40px rgba(46,107,255,.5);border-color:rgba(84,224,255,.4)}
+  .sol__body{padding:26px;display:flex;flex-direction:column;flex:1}
+  .sol__fam{display:inline-flex;width:fit-content;font-family:var(--fm);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;padding:5px 11px;border-radius:999px;margin-bottom:16px}
+  .sol__fam--docs{background:rgba(46,107,255,.14);color:var(--cyan)}
+  .sol__fam--cyber{background:rgba(255,84,112,.14);color:var(--hot)}
+  .sol__fam--search{background:rgba(61,220,151,.14);color:var(--ok)}
+  .sol__fam--data{background:rgba(124,58,237,.18);color:#A78BFA}
+  .sol__fam--tools{background:rgba(180,83,9,.2);color:#FFB454}
+  .sol h3{font-family:var(--fd);font-weight:600;font-size:1.28rem;letter-spacing:-.01em;margin-bottom:10px;line-height:1.16}
+  .sol p{color:var(--txt2);font-size:.94rem;line-height:1.58;margin-bottom:18px}
+  .sol__flowlbl{font-family:var(--fm);font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+  .flow{display:flex;flex-direction:column;gap:10px;margin-bottom:20px}
+  .flow__s{position:relative;font-family:var(--fm);font-size:.72rem;color:var(--txt2);padding-left:22px;line-height:1.3}
+  .flow__s::before{content:"";position:absolute;left:3px;top:4px;width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan);z-index:1}
+  .flow__s:not(:last-child)::after{content:"";position:absolute;left:6px;top:10px;width:1px;height:calc(100% + 5px);background:var(--line)}
+  .sol__more{font-family:var(--fm);font-size:.72rem;color:var(--cyan);font-weight:500;margin-top:auto}
+  .sol__more:hover{text-decoration:underline}
+
+  /* CTA */
+  .book{position:relative;overflow:hidden;padding:120px 0;border-top:1px solid var(--line-soft)}
+  .book::before{content:"";position:absolute;top:-30%;left:50%;transform:translateX(-50%);width:1100px;height:760px;border-radius:50%;pointer-events:none;background:radial-gradient(closest-side,rgba(46,107,255,.22),transparent 70%)}
+  .book .wrap{position:relative;z-index:2;text-align:center}
+  .book .h2{font-size:clamp(2.3rem,5.4vw,4.4rem)}
+  .book .lead{margin-inline:auto}
+
+  /* FOOTER */
+  .foot{border-top:1px solid var(--line-soft);padding:46px 0;background:var(--bg2);position:relative;z-index:2}
+  .foot__in{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px}
+  .foot small{font-family:var(--fm);font-size:.66rem;color:#3D4660}
+
+  .rv{opacity:0;transform:translateY(34px);filter:blur(6px);transition:opacity .85s var(--ease),transform .85s var(--ease),filter .85s var(--ease)}
+  .rv.in{opacity:1;transform:none;filter:none}
+  @keyframes f{from{opacity:0}to{opacity:1}}
+
+  @media(max-width:920px){.solgrid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:640px){
+    .solgrid{grid-template-columns:1fr}
+    .links{gap:12px}
+    .links .nlink{display:none}
+    .brand small{display:none}
+    .wrap{padding-inline:22px}
+    .shero{padding:120px 0 36px}
+    .shero h1{font-size:clamp(2.1rem,9vw,3rem)}
+    .book{padding:84px 0}
+    .book .btn{width:100%;justify-content:center}
+  }
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1!important;transform:none!important;filter:none!important}.cur,.cur2{display:none!important}}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<div class="cur" id="cur"></div><div class="cur2" id="cur2"></div>
+
+<nav class="nav" id="nav"><div class="wrap nav__in">
+  <a href="index.html" class="brand"><span class="mk">T</span> TAG <small>Tunisian Automation Group</small></a>
+  <div class="links">
+    <a href="index.html#services" class="nlink" data-i18n="nav.services">What we automate</a>
+    <a href="index.html#contact" class="nlink" data-i18n="nav.contact">Contact</a>
+    <button class="lang" id="lang" type="button" aria-label="Switch language"><span class="lang__en">EN</span><span class="lang__sep">/</span><span class="lang__fr">FR</span></button>
+    <a href="index.html#contact" class="cta" data-i18n="nav.book">Book a call</a>
+  </div>
+</div></nav>
+
+<header class="shero"><div class="wrap">
+  <a href="index.html" class="back" data-i18n="nav.home">← Back to home</a>
+  <h1 data-i18n="sh.h1">Automation <span class="mark">solutions.</span></h1>
+  <p class="lead" data-i18n="sh.lead">Concrete use cases we build across our five families of automation. Not a fixed menu, a starting point for what's possible.</p>
+</div></header>
+
+<section class="solwrap"><div class="wrap">
+  <div class="solgrid">
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--docs" data-i18n="fam.docs">Documents</span><h3 data-i18n="s1t">Accounts payable automation</h3><p data-i18n="s1d">Streamline accounts payable and speed up invoice processing end to end.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s1w"><span class="flow__s">Invoice arrives</span><span class="flow__s">AI reads &amp; validates</span><span class="flow__s">Matched to the PO</span><span class="flow__s">Posted to your ERP</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--docs" data-i18n="fam.docs">Documents</span><h3 data-i18n="s2t">Electronic invoices</h3><p data-i18n="s2d">Capture and feed e-invoices into your AP flow with ease.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s2w"><span class="flow__s">E-invoice received</span><span class="flow__s">Format auto-detected</span><span class="flow__s">Data extracted</span><span class="flow__s">Synced to AP system</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--docs" data-i18n="fam.docs">Documents</span><h3 data-i18n="s3t">Forms processing</h3><p data-i18n="s3d">Cut manual data-capture costs from any kind of form.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s3w"><span class="flow__s">Form scanned</span><span class="flow__s">Fields recognized</span><span class="flow__s">Data validated</span><span class="flow__s">Exported to your database</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--docs" data-i18n="fam.docs">Documents</span><h3 data-i18n="s4t">Document fraud detection</h3><p data-i18n="s4d">Protect your organization from forged or altered documents.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s4w"><span class="flow__s">Document submitted</span><span class="flow__s">AI checks authenticity</span><span class="flow__s">Anomaly flagged</span><span class="flow__s">Alert sent for review</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--docs" data-i18n="fam.docs">Documents</span><h3 data-i18n="s5t">Digital document archiving</h3><p data-i18n="s5d">Searchable, digitally archived documents for every process.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s5w"><span class="flow__s">Document received</span><span class="flow__s">Auto-classified</span><span class="flow__s">Indexed &amp; tagged</span><span class="flow__s">Stored &amp; searchable</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--docs" data-i18n="fam.docs">Documents</span><h3 data-i18n="s6t">Mailroom automation</h3><p data-i18n="s6d">Capture the data in incoming mail and route it where it belongs.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s6w"><span class="flow__s">Mail or email arrives</span><span class="flow__s">Type identified</span><span class="flow__s">Data captured</span><span class="flow__s">Routed to the right team</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--docs" data-i18n="fam.docs">Documents</span><h3 data-i18n="s7t">Customer onboarding &amp; KYC</h3><p data-i18n="s7d">Verify identity documents in seconds for fast onboarding.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s7w"><span class="flow__s">ID uploaded</span><span class="flow__s">Identity verified</span><span class="flow__s">Checks passed</span><span class="flow__s">Account approved</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--tools" data-i18n="fam.tools">AI tools &amp; assistants</span><h3 data-i18n="s8t">Process intelligence</h3><p data-i18n="s8d">Gain insights into your processes and own them.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s8w"><span class="flow__s">Process data collected</span><span class="flow__s">Bottlenecks detected</span><span class="flow__s">Insights generated</span><span class="flow__s">Recommendations delivered</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--data" data-i18n="fam.data">Data pipelines</span><h3 data-i18n="s9t">Intelligent process automation</h3><p data-i18n="s9d">Turn enterprise data into insights and work smarter and faster.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s9w"><span class="flow__s">Data ingested</span><span class="flow__s">AI interprets it</span><span class="flow__s">Decision applied</span><span class="flow__s">Action triggered</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--data" data-i18n="fam.data">Data pipelines</span><h3 data-i18n="s10t">Robotic process automation</h3><p data-i18n="s10d">Automate repetitive, rule-based tasks with software robots.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s10w"><span class="flow__s">Trigger fires</span><span class="flow__s">Bot logs in</span><span class="flow__s">Repetitive steps run</span><span class="flow__s">Result logged</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--tools" data-i18n="fam.tools">AI tools &amp; assistants</span><h3 data-i18n="s11t">Enterprise automation</h3><p data-i18n="s11d">Transform your business processes, starting with knowing them.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s11w"><span class="flow__s">Process mapped</span><span class="flow__s">Steps automated</span><span class="flow__s">Systems connected</span><span class="flow__s">Monitored &amp; improved</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--tools" data-i18n="fam.tools">AI tools &amp; assistants</span><h3 data-i18n="s12t">Hyperautomation</h3><p data-i18n="s12d">Combine AI, RPA and workflows to automate end to end.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s12w"><span class="flow__s">Opportunity spotted</span><span class="flow__s">AI + RPA combined</span><span class="flow__s">Workflow orchestrated</span><span class="flow__s">Scaled end to end</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--cyber" data-i18n="fam.cyber">Cybersecurity</span><h3 data-i18n="s13t">Cyberattack detection</h3><p data-i18n="s13d">Inspect every request and alert the moment a threat appears.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s13w"><span class="flow__s">Request comes in</span><span class="flow__s">Inspected in real time</span><span class="flow__s">Threat signal detected</span><span class="flow__s">Email alert sent</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--cyber" data-i18n="fam.cyber">Cybersecurity</span><h3 data-i18n="s14t">Real-time threat monitoring</h3><p data-i18n="s14d">Watch all incoming traffic and log suspicious activity.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s14w"><span class="flow__s">Traffic monitored</span><span class="flow__s">Anomaly detected</span><span class="flow__s">Activity logged</span><span class="flow__s">Team notified</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--search" data-i18n="fam.search">Internal search</span><h3 data-i18n="s15t">Ask-your-documents Q&amp;A</h3><p data-i18n="s15d">Question your files in natural language, with sourced answers.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s15w"><span class="flow__s">Question asked</span><span class="flow__s">Documents searched</span><span class="flow__s">Answer composed</span><span class="flow__s">Source cited</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--search" data-i18n="fam.search">Internal search</span><h3 data-i18n="s16t">Knowledge base assistant</h3><p data-i18n="s16d">A searchable memory of everything your company knows.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s16w"><span class="flow__s">Files indexed</span><span class="flow__s">Employee asks</span><span class="flow__s">Relevant answer found</span><span class="flow__s">Delivered instantly</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--data" data-i18n="fam.data">Data pipelines</span><h3 data-i18n="s17t">ERP / CRM integration</h3><p data-i18n="s17d">Push structured data straight into your core systems.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s17w"><span class="flow__s">Data created in app A</span><span class="flow__s">Transformed</span><span class="flow__s">Validated</span><span class="flow__s">Written to ERP / CRM</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+    <article class="sol rv"><div class="sol__body"><span class="sol__fam sol__fam--tools" data-i18n="fam.tools">AI tools &amp; assistants</span><h3 data-i18n="s18t">Internal chatbots &amp; assistants</h3><p data-i18n="s18d">Custom assistants that answer and act for your teams.</p><div class="sol__flowlbl" data-i18n="sol.flow">Example workflow</div><div class="flow" data-i18n="s18w"><span class="flow__s">User asks the chatbot</span><span class="flow__s">Intent understood</span><span class="flow__s">System queried</span><span class="flow__s">Reply or action returned</span></div><a class="sol__more" href="index.html#contact" data-i18n="sol.more">Discuss this →</a></div></article>
+  </div>
+</div></section>
+
+<section class="book"><div class="wrap">
+  <h2 class="h2" data-i18n="cta.h2">Ready to automate something?</h2>
+  <p class="lead" data-i18n="cta.lead">Tell us the process that's costing you time. We'll show you live what AI can do with it, free.</p>
+  <a href="index.html#contact" class="btn btn--acc" data-i18n="cta.btn" style="margin-top:24px">Book a free call <span class="ar">→</span></a>
+</div></section>
+
+<footer class="foot"><div class="wrap foot__in">
+  <a href="index.html" class="brand"><span class="mk">T</span> TAG</a>
+  <small>© 2026 Tunisian Automation Group</small>
+</div></footer>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>20)},{passive:true});
+
+  var FR={
+    "nav.services":"Ce qu'on automatise",
+    "nav.contact":"Contact",
+    "nav.book":"Réserver un appel",
+    "nav.home":"← Retour à l'accueil",
+    "sh.h1":"Solutions <span class=\"mark\">d'automatisation.</span>",
+    "sh.lead":"Des cas d'usage concrets que nous construisons à travers nos cinq familles d'automatisation. Pas un menu figé, un point de départ pour ce qui est possible.",
+    "fam.docs":"Documents",
+    "fam.cyber":"Cybersécurité",
+    "fam.search":"Recherche interne",
+    "fam.data":"Pipelines de données",
+    "fam.tools":"Outils &amp; assistants IA",
+    "sol.more":"En discuter →",
+    "s1t":"Automatisation des comptes fournisseurs",
+    "s1d":"Fluidifiez vos comptes fournisseurs et accélérez le traitement des factures de bout en bout.",
+    "s2t":"Factures électroniques",
+    "s2d":"Captez et intégrez les e-factures dans votre flux fournisseurs en toute simplicité.",
+    "s3t":"Traitement des formulaires",
+    "s3d":"Réduisez les coûts de saisie manuelle, quel que soit le type de formulaire.",
+    "s4t":"Détection de fraude documentaire",
+    "s4d":"Protégez votre organisation contre les documents falsifiés ou altérés.",
+    "s5t":"Archivage numérique des documents",
+    "s5d":"Des documents archivés numériquement et consultables pour chaque processus.",
+    "s6t":"Automatisation du courrier entrant",
+    "s6d":"Captez les données du courrier entrant et acheminez-les au bon endroit.",
+    "s7t":"Onboarding client &amp; KYC",
+    "s7d":"Vérifiez les pièces d'identité en quelques secondes pour un onboarding rapide.",
+    "s8t":"Process intelligence",
+    "s8d":"Obtenez des insights sur vos processus et maîtrisez-les.",
+    "s9t":"Automatisation intelligente des processus",
+    "s9d":"Transformez vos données d'entreprise en insights et travaillez plus vite.",
+    "s10t":"Automatisation robotisée (RPA)",
+    "s10d":"Automatisez les tâches répétitives et basées sur des règles avec des robots logiciels.",
+    "s11t":"Automatisation d'entreprise",
+    "s11d":"Transformez vos processus métier, en commençant par les comprendre.",
+    "s12t":"Hyperautomatisation",
+    "s12d":"Combinez IA, RPA et workflows pour automatiser de bout en bout.",
+    "s13t":"Détection de cyberattaques",
+    "s13d":"Inspectez chaque requête et alertez dès qu'une menace apparaît.",
+    "s14t":"Surveillance des menaces en temps réel",
+    "s14d":"Surveillez tout le trafic entrant et journalisez les activités suspectes.",
+    "s15t":"Questions-réponses sur vos documents",
+    "s15d":"Interrogez vos fichiers en langage naturel, avec des réponses sourcées.",
+    "s16t":"Assistant base de connaissances",
+    "s16d":"Une mémoire consultable de tout ce que votre entreprise sait.",
+    "s17t":"Intégration ERP / CRM",
+    "s17d":"Injectez les données structurées directement dans vos systèmes centraux.",
+    "s18t":"Chatbots &amp; assistants internes",
+    "s18d":"Des assistants sur mesure qui répondent et agissent pour vos équipes.",
+    "sol.flow":"Exemple de workflow",
+    "s1w":"<span class=\"flow__s\">Facture reçue</span><span class=\"flow__s\">L'IA lit et valide</span><span class=\"flow__s\">Rapprochée au bon de commande</span><span class=\"flow__s\">Enregistrée dans votre ERP</span>",
+    "s2w":"<span class=\"flow__s\">E-facture reçue</span><span class=\"flow__s\">Format détecté</span><span class=\"flow__s\">Données extraites</span><span class=\"flow__s\">Synchronisée avec la compta fournisseurs</span>",
+    "s3w":"<span class=\"flow__s\">Formulaire scanné</span><span class=\"flow__s\">Champs reconnus</span><span class=\"flow__s\">Données validées</span><span class=\"flow__s\">Exportées vers votre base</span>",
+    "s4w":"<span class=\"flow__s\">Document soumis</span><span class=\"flow__s\">L'IA vérifie l'authenticité</span><span class=\"flow__s\">Anomalie signalée</span><span class=\"flow__s\">Alerte envoyée pour contrôle</span>",
+    "s5w":"<span class=\"flow__s\">Document reçu</span><span class=\"flow__s\">Classé automatiquement</span><span class=\"flow__s\">Indexé et étiqueté</span><span class=\"flow__s\">Stocké et consultable</span>",
+    "s6w":"<span class=\"flow__s\">Courrier ou email reçu</span><span class=\"flow__s\">Type identifié</span><span class=\"flow__s\">Données captées</span><span class=\"flow__s\">Acheminé à la bonne équipe</span>",
+    "s7w":"<span class=\"flow__s\">Pièce d'identité envoyée</span><span class=\"flow__s\">Identité vérifiée</span><span class=\"flow__s\">Contrôles validés</span><span class=\"flow__s\">Compte approuvé</span>",
+    "s8w":"<span class=\"flow__s\">Données de processus collectées</span><span class=\"flow__s\">Goulots détectés</span><span class=\"flow__s\">Insights générés</span><span class=\"flow__s\">Recommandations livrées</span>",
+    "s9w":"<span class=\"flow__s\">Données ingérées</span><span class=\"flow__s\">L'IA les interprète</span><span class=\"flow__s\">Décision appliquée</span><span class=\"flow__s\">Action déclenchée</span>",
+    "s10w":"<span class=\"flow__s\">Déclencheur activé</span><span class=\"flow__s\">Le bot se connecte</span><span class=\"flow__s\">Étapes répétitives exécutées</span><span class=\"flow__s\">Résultat journalisé</span>",
+    "s11w":"<span class=\"flow__s\">Processus cartographié</span><span class=\"flow__s\">Étapes automatisées</span><span class=\"flow__s\">Systèmes connectés</span><span class=\"flow__s\">Suivi et amélioré</span>",
+    "s12w":"<span class=\"flow__s\">Opportunité repérée</span><span class=\"flow__s\">IA + RPA combinées</span><span class=\"flow__s\">Workflow orchestré</span><span class=\"flow__s\">Mis à l'échelle de bout en bout</span>",
+    "s13w":"<span class=\"flow__s\">Requête entrante</span><span class=\"flow__s\">Inspectée en temps réel</span><span class=\"flow__s\">Signal de menace détecté</span><span class=\"flow__s\">Alerte email envoyée</span>",
+    "s14w":"<span class=\"flow__s\">Trafic surveillé</span><span class=\"flow__s\">Anomalie détectée</span><span class=\"flow__s\">Activité journalisée</span><span class=\"flow__s\">Équipe notifiée</span>",
+    "s15w":"<span class=\"flow__s\">Question posée</span><span class=\"flow__s\">Documents recherchés</span><span class=\"flow__s\">Réponse composée</span><span class=\"flow__s\">Source citée</span>",
+    "s16w":"<span class=\"flow__s\">Fichiers indexés</span><span class=\"flow__s\">L'employé demande</span><span class=\"flow__s\">Réponse pertinente trouvée</span><span class=\"flow__s\">Livrée instantanément</span>",
+    "s17w":"<span class=\"flow__s\">Donnée créée dans l'app A</span><span class=\"flow__s\">Transformée</span><span class=\"flow__s\">Validée</span><span class=\"flow__s\">Écrite dans l'ERP / CRM</span>",
+    "s18w":"<span class=\"flow__s\">L'utilisateur interroge le chatbot</span><span class=\"flow__s\">Intention comprise</span><span class=\"flow__s\">Système interrogé</span><span class=\"flow__s\">Réponse ou action renvoyée</span>",
+    "cta.h2":"Prêt à automatiser quelque chose ?",
+    "cta.lead":"Dites-nous quel processus vous coûte du temps. Nous vous montrons en direct ce que l'IA peut en faire, gratuitement.",
+    "cta.btn":"Réserver un appel gratuit <span class=\"ar\">→</span>"
+  };
+  var TITLE={en:document.title,fr:"Solutions d'automatisation : Tunisian Automation Group"};
+  var EN={};
+  document.querySelectorAll('[data-i18n]').forEach(function(el){EN[el.getAttribute('data-i18n')]=el.innerHTML;});
+  function setLang(l){
+    if(l!=='fr')l='en';
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var k=el.getAttribute('data-i18n');
+      var v=(l==='fr'&&FR[k]!=null)?FR[k]:EN[k];
+      if(v!=null&&el.innerHTML!==v)el.innerHTML=v;
+    });
+    document.documentElement.lang=l;
+    document.title=TITLE[l]||TITLE.en;
+    try{localStorage.setItem('tag_lang',l);}catch(e){}
+  }
+  var langBtn=document.getElementById('lang');
+  if(langBtn)langBtn.addEventListener('click',function(){setLang(document.documentElement.lang==='fr'?'en':'fr');});
+  var savedLang='en';try{savedLang=localStorage.getItem('tag_lang')||'en';}catch(e){}
+  setLang(savedLang);
+
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var rvs=document.querySelectorAll('.rv');
+  if(reduce||!('IntersectionObserver'in window)){rvs.forEach(function(e){e.classList.add('in')})}
+  else{var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12,rootMargin:'0px 0px -50px 0px'});rvs.forEach(function(e){io.observe(e)})}
+})();
+</script>
+<script>
+(function(){
+  var nav=document.getElementById('nav');
+  if(nav)addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>20)},{passive:true});
+  var prog=document.getElementById('prog');
+  if(prog)addEventListener('scroll',function(){var h=document.documentElement;var sc=h.scrollTop/((h.scrollHeight-h.clientHeight)||1);prog.style.transform='scaleX('+sc+')'},{passive:true});
+  if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var c=document.getElementById('cur'),c2=document.getElementById('cur2'),x=0,y=0,x2=0,y2=0;
+    addEventListener('pointermove',function(e){x=e.clientX;y=e.clientY;c.style.left=x+'px';c.style.top=y+'px'},{passive:true});
+    (function loop(){x2+=(x-x2)*.18;y2+=(y-y2)*.18;c2.style.left=x2+'px';c2.style.top=y2+'px';requestAnimationFrame(loop)})();
+    document.querySelectorAll('a,button,.sol').forEach(function(el){el.addEventListener('mouseenter',function(){c2.classList.add('big')});el.addEventListener('mouseleave',function(){c2.classList.remove('big')})});
+  }
+})();
+</script>
+</body>
+</html>
